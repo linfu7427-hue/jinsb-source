@@ -1,0 +1,17 @@
+{
+ "name": "阿杰的源",
+ "description": "jinsb 插件源",
+ "packages": [
+  {
+   "id": "com.ajie.global120hz",
+   "name": "Global120Hz",
+   "version": "1.0",
+   "author": "Muse",
+   "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。",
+   "section": "显示",
+   "only": "bar",
+   "file": "packages/com.ajie.global120hz-1.0.json",
+   "sha256": "bfbfdce07a341e986f0b63a4b6315a1192888fdebf8e86dfbb538d10ebd780c0"
+  }
+ ]
+}
