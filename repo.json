@@ -5,299 +5,299 @@
   {
    "id": "com.ajie.cask3.alipay",
    "name": "Cask 3（支付宝）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.alipay.iphoneclient",
-   "file": "packages/com.ajie.cask3.alipay-1.0.5.json",
-   "sha256": "af0726c8530557a3398556befef52368eb752a574f5be8c9b2a79f603bfc00cf"
+   "file": "packages/com.ajie.cask3.alipay-1.0.6.json",
+   "sha256": "28eb00dd38b7b5988fa48f95272b2e567cd0d137d565fedad4037383391d3184"
   },
   {
    "id": "com.ajie.cask3.amap",
    "name": "Cask 3（高德地图）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "高德地图列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.autonavi.amap",
-   "file": "packages/com.ajie.cask3.amap-1.0.5.json",
-   "sha256": "0e8c1a39caf3f7011b8e1b5f17c6fb949ab10e318fd640be044122f1068d7d75"
+   "file": "packages/com.ajie.cask3.amap-1.0.6.json",
+   "sha256": "4dcd988fd5e5392e0d7b85f15b3ad82a4d0613e1f0ef3563fb7e99008d93a21c"
   },
   {
    "id": "com.ajie.cask3.appstore",
    "name": "Cask 3（App Store）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "App Store列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.AppStore",
-   "file": "packages/com.ajie.cask3.appstore-1.0.5.json",
-   "sha256": "f699979c70ea9ab931c6190bcd9f3c589083e64c9d7ee0b2460b7501e2f1ee98"
+   "file": "packages/com.ajie.cask3.appstore-1.0.6.json",
+   "sha256": "f0745c9f3edfc769fd23dd91d643cbc19780bed2946069a7fc53e42e3124f81e"
   },
   {
    "id": "com.ajie.cask3.baidu",
    "name": "Cask 3（百度）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "百度列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.baidu.BaiduMobile",
-   "file": "packages/com.ajie.cask3.baidu-1.0.5.json",
-   "sha256": "61a2829a4bc19462ea018a91f37a906f5fac9b747c7c3ae713ad23bfd41a1ff4"
+   "file": "packages/com.ajie.cask3.baidu-1.0.6.json",
+   "sha256": "6d3a6939c0466db40f0bee32881d2df6203587fd2cbc2f86802f6124d9706274"
   },
   {
    "id": "com.ajie.cask3.bilibili",
    "name": "Cask 3（哔哩哔哩）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "哔哩哔哩列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "tv.danmaku.bilianime",
-   "file": "packages/com.ajie.cask3.bilibili-1.0.5.json",
-   "sha256": "76f68da5f8e2909d5e5840c74e77cb4c538337656cac0e9f8ba96d6d71fd162b"
+   "file": "packages/com.ajie.cask3.bilibili-1.0.6.json",
+   "sha256": "ae62c3328912bbdb7c423a083a01b948bde825f6e5aff8b14bb95ca5c241f59c"
   },
   {
    "id": "com.ajie.cask3.douyin",
    "name": "Cask 3（抖音）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.ss.iphone.ugc.Aweme",
-   "file": "packages/com.ajie.cask3.douyin-1.0.5.json",
-   "sha256": "04617344ff231b5eae8985ff18cdc9f1e4db9dd56f71bf04a5cf9274e9ceeb45"
+   "file": "packages/com.ajie.cask3.douyin-1.0.6.json",
+   "sha256": "d96d0f5ae0e89037df59c0ea230ead4dee54633832cd67a3b4e25e071d31ecb8"
   },
   {
    "id": "com.ajie.cask3.jd",
    "name": "Cask 3（京东）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.360buy.jdmobile",
-   "file": "packages/com.ajie.cask3.jd-1.0.5.json",
-   "sha256": "3db795e4caf98f3903b6b78c6ac7f9a6755a6fc732d3c24fa800f701d70ba4ae"
+   "file": "packages/com.ajie.cask3.jd-1.0.6.json",
+   "sha256": "b0ad44c2bbdcb7528b14971a60ba9d4799f0b65802dee05db09d348b21fc972e"
   },
   {
    "id": "com.ajie.cask3.mail",
    "name": "Cask 3（邮件）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.mobilemail",
-   "file": "packages/com.ajie.cask3.mail-1.0.5.json",
-   "sha256": "c55e081627e134aa90ae14c22134047df7409534020324a7476e8011b417dbfb"
+   "file": "packages/com.ajie.cask3.mail-1.0.6.json",
+   "sha256": "b04644614e177d81d9818eb6032ce3caabb048b9e54f62da10f51b891ff77803"
   },
   {
    "id": "com.ajie.cask3.meituan",
    "name": "Cask 3（美团）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.meituan.imeituan",
-   "file": "packages/com.ajie.cask3.meituan-1.0.5.json",
-   "sha256": "1785decbad1082a15540375ea9b3cd5c24a0b46d87880cd6c2a8c55baeec54c2"
+   "file": "packages/com.ajie.cask3.meituan-1.0.6.json",
+   "sha256": "1686c129851ecac1e672fb0f6bd3aea59e091b4e12752b4c97243f197fefa3d6"
   },
   {
    "id": "com.ajie.cask3.messages",
    "name": "Cask 3（信息）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.MobileSMS",
-   "file": "packages/com.ajie.cask3.messages-1.0.5.json",
-   "sha256": "8f282f8da54680355b502a0ce2122193b6caf4a198cce54355b9e90e8a3439a1"
+   "file": "packages/com.ajie.cask3.messages-1.0.6.json",
+   "sha256": "7c19bf2ba8e4fe6e6a518583ae5546eb9406b4fd435393af3a2d18d28c4b2bd7"
   },
   {
    "id": "com.ajie.cask3.music",
    "name": "Cask 3（音乐）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.Music",
-   "file": "packages/com.ajie.cask3.music-1.0.5.json",
-   "sha256": "39a3ebf5280fbde4ceadc20dd706e1f2a0867557b429157d09df0c887f4d9a00"
+   "file": "packages/com.ajie.cask3.music-1.0.6.json",
+   "sha256": "5287b8373f4f2a8f91577d611a3234a36bfb775842dd45f565450aa57b2be9d2"
   },
   {
    "id": "com.ajie.cask3.netease",
    "name": "Cask 3（网易云音乐）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "网易云音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.netease.cloudmusic",
-   "file": "packages/com.ajie.cask3.netease-1.0.5.json",
-   "sha256": "bff530a18891b0edabc7dd5c5a3d7fd9924611108b968aa005fc8c668645e28d"
+   "file": "packages/com.ajie.cask3.netease-1.0.6.json",
+   "sha256": "2af8bd65f3a8ceae47751a4a341487027063afa6c108073790f78dece75ce5a3"
   },
   {
    "id": "com.ajie.cask3.notes",
    "name": "Cask 3（备忘录）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.mobilenotes",
-   "file": "packages/com.ajie.cask3.notes-1.0.5.json",
-   "sha256": "c27eff8a38e822d93ea65db11abccbf7b2fc90813c36c54ce2186c20e90cb182"
+   "file": "packages/com.ajie.cask3.notes-1.0.6.json",
+   "sha256": "247fb51e9240a3c39d1896988bde04f3f844404266d0c94e4c6988182d6f66ff"
   },
   {
    "id": "com.ajie.cask3.pinduoduo",
    "name": "Cask 3（拼多多）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.xunmeng.pinduoduo",
-   "file": "packages/com.ajie.cask3.pinduoduo-1.0.5.json",
-   "sha256": "40a5a2db87523afbdea73e2403ca8cabfbebcd818b55600081be2079b8f4b39f"
+   "file": "packages/com.ajie.cask3.pinduoduo-1.0.6.json",
+   "sha256": "b51cbb048eada8eac260398a2071f9eb4cf1794132a35efaed57b440ca664539"
   },
   {
    "id": "com.ajie.cask3.qq",
    "name": "Cask 3（QQ）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.tencent.mqq",
-   "file": "packages/com.ajie.cask3.qq-1.0.5.json",
-   "sha256": "d60df88b6d014356772d6bd01e6d023ec6689e9e8a9e98f0c70e69e93aa23540"
+   "file": "packages/com.ajie.cask3.qq-1.0.6.json",
+   "sha256": "3e4f9216106bcf2806caa070c120a2d05afb719c1c87339a03937b9accdad751"
   },
   {
    "id": "com.ajie.cask3.qqmusic",
    "name": "Cask 3（QQ音乐）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "QQ音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.tencent.QQMusic",
-   "file": "packages/com.ajie.cask3.qqmusic-1.0.5.json",
-   "sha256": "aa75775505d7c3b90c8a30a9099c46948b1af6d6dae72604ad15923019f39582"
+   "file": "packages/com.ajie.cask3.qqmusic-1.0.6.json",
+   "sha256": "a60744f0e7f230bb272a906a2c12f2987bde1bea1226d4221e8211d0ef286635"
   },
   {
    "id": "com.ajie.cask3.safari",
    "name": "Cask 3（Safari）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.mobilesafari",
-   "file": "packages/com.ajie.cask3.safari-1.0.5.json",
-   "sha256": "c1c99536f73ac6cea7eb0c6f4676f36a0e7675b0557b8c8b2f0cdbc1287f2a05"
+   "file": "packages/com.ajie.cask3.safari-1.0.6.json",
+   "sha256": "7569888b128e1d1d952334f290ff37fb103742dfd818f9916658ac953ea831a5"
   },
   {
    "id": "com.ajie.cask3.settings",
    "name": "Cask 3（设置）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "⚠️ jinsb 目前注入不了设置 App（系统 App 没有数据容器，注入时会提示“未安装此应用”），装了也没效果，等 jinsb 更新支持系统 App 后再用。其他 App 版不受影响。",
    "section": "列表动画",
    "app": "com.apple.Preferences",
-   "file": "packages/com.ajie.cask3.settings-1.0.5.json",
-   "sha256": "f6db2390138d5764b342b9cb79faebef8ecfcbd2211e7af1127dd5cc57b3053d"
+   "file": "packages/com.ajie.cask3.settings-1.0.6.json",
+   "sha256": "341b612349e72853be4262455ced7da9acd9fc200c4d08dd47ef5e16cbce32c7"
   },
   {
    "id": "com.ajie.cask3.shortcuts",
    "name": "Cask 3（快捷指令）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "快捷指令列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.apple.shortcuts",
-   "file": "packages/com.ajie.cask3.shortcuts-1.0.5.json",
-   "sha256": "ee1952b97ea72da964e7233f971b2d83270cbce24b1d2afb511ad0ffd41ccab1"
+   "file": "packages/com.ajie.cask3.shortcuts-1.0.6.json",
+   "sha256": "a8539bc84f3a247771df1fafb74c164c34efc252c34daf55f5c85d387e9108ea"
   },
   {
    "id": "com.ajie.cask3.taobao",
    "name": "Cask 3（淘宝）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "淘宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.taobao.taobao4iphone",
-   "file": "packages/com.ajie.cask3.taobao-1.0.5.json",
-   "sha256": "689a35d9ff6afd3b305cffeb9c98c99b0da791f12205bebb09971458fa5ee962"
+   "file": "packages/com.ajie.cask3.taobao-1.0.6.json",
+   "sha256": "410874089f02b3e6720f391973430aaac4eb3929ee9cdf1fb0051dfa08e1b163"
   },
   {
    "id": "com.ajie.cask3.telegram",
    "name": "Cask 3（Telegram）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "Telegram列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "ph.telegra.Telegraph",
-   "file": "packages/com.ajie.cask3.telegram-1.0.5.json",
-   "sha256": "7821346338353fa80535e2ad6e74fcc64a2a060497c354c908fe361dfff8e97f"
+   "file": "packages/com.ajie.cask3.telegram-1.0.6.json",
+   "sha256": "0001148ae9a130192f7dbdda1c789e00d9850984817412b96ef24210c11742f7"
   },
   {
    "id": "com.ajie.cask3.wechat",
    "name": "Cask 3（微信）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "微信列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.tencent.xin",
-   "file": "packages/com.ajie.cask3.wechat-1.0.5.json",
-   "sha256": "729a46b03e4e401e53fbada8d1fcb47e7aa3e1f807b1338e91da8d4841a0cc9f"
+   "file": "packages/com.ajie.cask3.wechat-1.0.6.json",
+   "sha256": "bd5233d251658c3e5300df7481a5059cc640405c5ffaf972d0e128d334f626fc"
   },
   {
    "id": "com.ajie.cask3.weibo",
    "name": "Cask 3（微博）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "微博列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.sina.weibo",
-   "file": "packages/com.ajie.cask3.weibo-1.0.5.json",
-   "sha256": "e7e429b21f156f7767f284be6d233764216ea3e478071923c831754e31a32178"
+   "file": "packages/com.ajie.cask3.weibo-1.0.6.json",
+   "sha256": "cc8b19f511e4103495a1fc2ec45e042b244444d2edf55415780e482f57034644"
   },
   {
    "id": "com.ajie.cask3.xianyu",
    "name": "Cask 3（闲鱼）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.taobao.fleamarket",
-   "file": "packages/com.ajie.cask3.xianyu-1.0.5.json",
-   "sha256": "1aeaa818dec05826260c5030923752dc3402a58255c9439aa8e158b355c429ed"
+   "file": "packages/com.ajie.cask3.xianyu-1.0.6.json",
+   "sha256": "a95c5e35c4a456165aaf14baf372023cad74641957ec680bbf54eaf45625621b"
   },
   {
    "id": "com.ajie.cask3.xiaohongshu",
    "name": "Cask 3（小红书）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "小红书列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.xingin.discover",
-   "file": "packages/com.ajie.cask3.xiaohongshu-1.0.5.json",
-   "sha256": "86c3427133c219bb817ad0827d0f58e2ec8a21f7134392ff57ad05bef36cd511"
+   "file": "packages/com.ajie.cask3.xiaohongshu-1.0.6.json",
+   "sha256": "b6d9d585495a90f466d8759048f819867ee7115485479613f4f0ebce0ae8ddd1"
   },
   {
    "id": "com.ajie.cask3.youtube",
    "name": "Cask 3（YouTube）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "YouTube列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.google.ios.youtube",
-   "file": "packages/com.ajie.cask3.youtube-1.0.5.json",
-   "sha256": "7cf8884ce127d0ae37daab10c845969e0f311ffb5b41935a591f8899c60d3783"
+   "file": "packages/com.ajie.cask3.youtube-1.0.6.json",
+   "sha256": "77bcb757f6f27a743bb5742b690f55302fe95a816f51952ce817c0dfba293a78"
   },
   {
    "id": "com.ajie.cask3.zhihu",
    "name": "Cask 3（知乎）",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
    "description": "知乎列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
    "section": "列表动画",
    "app": "com.zhihu.ios",
-   "file": "packages/com.ajie.cask3.zhihu-1.0.5.json",
-   "sha256": "31114184fcb33b5f500361a05d6e7b80769ad9f9d75bf9e9bc4209bfd62b9b79"
+   "file": "packages/com.ajie.cask3.zhihu-1.0.6.json",
+   "sha256": "f7cfa723a60eeb7dd60115a8089b935e1797275ae7f18dcfb10edd97aa0c8ebe"
   },
   {
    "id": "com.ajie.global120hz",
