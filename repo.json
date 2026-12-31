@@ -309,6 +309,16 @@
    "only": "bar",
    "file": "packages/com.ajie.global120hz-1.0.json",
    "sha256": "bfbfdce07a341e986f0b63a4b6315a1192888fdebf8e86dfbb538d10ebd780c0"
+  },
+  {
+   "id": "com.ajie.nopaste",
+   "name": "去粘贴弹窗 NoPaste",
+   "version": "1.0.0",
+   "author": "0xkuj（原版 NoPasteAlerts16）/ jinsb 移植",
+   "description": "去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。",
+   "section": "系统",
+   "file": "packages/com.ajie.nopaste-1.0.0.json",
+   "sha256": "ef29d1fb862dd62dceb990ead17166e57c4f8789c943c4da5712648a0390e63c"
   }
  ]
 }
