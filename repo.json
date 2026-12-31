@@ -192,13 +192,13 @@
   {
    "id": "com.ajie.cask3.settings",
    "name": "Cask 3（设置）",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
-   "description": "设置列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
+   "description": "⚠️ jinsb 目前注入不了设置 App（系统 App 没有数据容器，注入时会提示“未安装此应用”），装了也没效果，等 jinsb 更新支持系统 App 后再用。其他 App 版不受影响。",
    "section": "列表动画",
    "app": "com.apple.Preferences",
-   "file": "packages/com.ajie.cask3.settings-1.0.3.json",
-   "sha256": "b5defa850d2a7e6fa4a8a75f5fda706b5f257d592bcf918c93e91bb8ae596564"
+   "file": "packages/com.ajie.cask3.settings-1.0.4.json",
+   "sha256": "b79bd279c245893d10d2fd02159dc8ba4fe5ecf18cb37d9e0efde5931f6aaaa4"
   },
   {
    "id": "com.ajie.cask3.shortcuts",
