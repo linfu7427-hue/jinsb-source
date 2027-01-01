@@ -1,0 +1,21 @@
+{
+  "id": "com.ajie.nojump",
+  "name": "桌面书签零跳转 · NoJump",
+  "version": "1.0.0",
+  "author": "Muse 为阿杰制作",
+  "description": "实验版：拦截 WebClip/桌面书签图标点击，直接打开容器启动链接，跳过 Safari/快捷指令中转。容器本身仍须启动。没效果发日志 NoJump: tap 那行。",
+  "section": "桌面图标",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "启用",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "点桌面书签图标试。日志 NoJump: tap 显示取到的链接。"
+    }
+  ],
+  "script": "\n// NoJump 1.0.0 - WebClip/桌面书签零跳转(实验版)\n// 文献: SBIcon launchFromLocation:context: / performLaunchFromLocation:context:\n// (SpringBoardHome SBIcon.h); SBBookmarkIcon 持有 UIWebClip (webClip 属性)。\n// LiveContainer 启动链接 livecontainer://livecontainer-launch?bundle-name=...\n// 原流程: 点图标 -> Safari/快捷指令中转 -> 容器。 本插件在 SpringBoard\n// 拦截 SBBookmarkIcon 启动, 取 WebClip URL, 若是非 http scheme 或内嵌\n// 容器 scheme, 直接由 SpringBoard openURL 打开容器, 不走 Safari 中转。\n// 限制: 容器 App 本身仍须启动(guest 在容器进程内运行), 无法绕过;\n// 能去掉的是 Safari/快捷指令那一跳和横幅。\nlet running=true;\nfunction on(){return running&&!!pref(\"enabled\");}\nfunction read(o,s){if(!o)return null;try{return o.call(\"respondsToSelector:\",s)?o.call(s):null;}catch(e){return null;}}\nfunction urlOf(icon){\n  const clip=read(icon,\"webClip\")||icon;\n  const sels=[\"url\",\"URL\",\"webClipURL\",\"targetURL\",\"launchURL\",\"representedURL\"];\n  for(const s of sels){const v=read(clip,s);if(v)return String(v);}\n  const id=read(icon,\"leafIdentifier\")||read(icon,\"uniqueIdentifier\");\n  return id?String(id):null;\n}\nfunction direct(u){\n  if(!u)return null;\n  let s=u.trim();\n  try{s=decodeURIComponent(s);}catch(e){}\n  const m=s.match(/(livecontainer\\d?|gnoix|sidestore):\\/\\/[^\\s\"'<>]+/i);\n  if(m)return m[0];\n  if(/^[a-z][a-z0-9+.-]*:\\/\\//i.test(s)&&!/^https?:\\/\\//i.test(s))return s;\n  return null;\n}\nfunction openDirect(u){\n  try{\n    const url=cls(\"NSURL\").call(\"URLWithString:\",u);\n    const app=cls(\"UIApplication\").sharedApplication();\n    app.call(\"openURL:options:completionHandler:\",url,null,null);\n    return true;\n  }catch(e){log(\"NoJump: open error\",String(e));return false;}\n}\nfunction handle(self,orig,loc,ctx){\n  const name=read(self,\"displayName\");\n  const raw=urlOf(self);\n  const d=direct(raw);\n  log(\"NoJump: tap\",name,\"url\",raw,\"direct\",d);\n  if(on()&&d&&openDirect(d))return true;\n  return orig(loc,ctx);\n}\nfor(const sel of [\"launchFromLocation:context:\",\"performLaunchFromLocation:context:\"]){\n  try{hook(\"SBBookmarkIcon\",sel,(self,orig,loc,ctx)=>handle(self,orig,loc,ctx));}\n  catch(e){log(\"NoJump: hook error\",sel,String(e));}\n}\nonSwitch(v=>{running=!!v;});\nlog(\"NoJump 1.0.0 loaded\");\n"
+}
