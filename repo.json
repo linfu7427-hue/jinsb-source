@@ -339,6 +339,16 @@
    "section": "状态栏",
    "file": "packages/local.duobar.capsule.dualsim-1.2.5.json",
    "sha256": "7a1d118fa247d16af3c338d1c90b3da6088a988c826419c8de55656ecc00f302"
+  },
+  {
+   "id": "io.github.mattisklein.seconds.bar",
+   "name": "状态栏秒数 · Seconds 常显版",
+   "version": "0.2.3",
+   "author": "mattisklein · 007over汉化",
+   "description": "常显版：注入后一直显示秒数，不用点时钟、无自动恢复；锁屏解锁、空间暂时不足后自动恢复显示。秒数每秒柔和淡入。点时钟可临时隐藏，再点恢复。（同类「状态栏时钟日期」7选1，勿同时启用）",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/io.github.mattisklein.seconds.bar-0.2.3.json",
+   "sha256": "64f240eb217592f0ac0f374b93aaf23a383b52e3c20e7172d5eeef05bfa09afa"
   }
  ]
 }
