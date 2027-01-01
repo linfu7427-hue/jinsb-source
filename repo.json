@@ -343,12 +343,12 @@
   {
    "id": "io.github.mattisklein.seconds.bar",
    "name": "状态栏秒数 · Seconds 常显版",
-   "version": "0.2.4",
+   "version": "0.2.5",
    "author": "mattisklein · 007over汉化",
-   "description": "常显版：注入后一直显示秒数，不用点时钟、无自动恢复；锁屏解锁、空间暂时不足后自动恢复显示。秒数每秒轻柔淡入（0.55→1，0.6秒 easeOut，不闪）。点时钟可临时隐藏，再点恢复。（同类「状态栏时钟日期」7选1，勿同时启用）",
+   "description": "常显版：注入后一直显示秒数，不用点时钟、无自动恢复；锁屏解锁、空间暂时不足后自动恢复显示。秒数变化时微微翻页淡入（轻微上翻+上移，0.6秒 easeOut，柔和不生硬）。点时钟可临时隐藏，再点恢复。（同类「状态栏时钟日期」7选1，勿同时启用）",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/io.github.mattisklein.seconds.bar-0.2.4.json",
-   "sha256": "6a8886f2d52656df3152789fefd7e45714ad00aa66a1b758e301025f4424041d"
+   "file": "packages/io.github.mattisklein.seconds.bar-0.2.5.json",
+   "sha256": "f1c16acf1c3616f3623e393220b2878c6aad1b48fda9697b32477a6e2fc8acfb"
   }
  ]
 }
