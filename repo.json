@@ -323,12 +323,12 @@
   {
    "id": "com.ajie.islandexit",
    "name": "退出收进灵动岛 · IslandExit",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "author": "Muse 为阿杰制作",
-   "description": "实验版 1.0.7：修拉成长条。目标 frame 保持屏幕宽高比等比缩小、中心对准灵动岛，scale 保持原值，末段淡出。未真机验证。",
+   "description": "1.0.8 系统原生版：查 SpringBoard 头文件后重做。不再改图标落点（那是拉伸闪跳的根源），改为让系统判定每个 App 都是灵动岛转场目标，退出/打开走系统自带 SBFullScreenToHomeSystemApertureSwitcherModifier 网格形变收进岛，几何时序全由系统算。未真机验证；没效果发日志 IslandExit: apertureTarget / apertureModifier 两行。",
    "section": "外观动画",
-   "file": "packages/com.ajie.islandexit-1.0.7.json",
-   "sha256": "784a17d970f7502876a84a6ed8a7a6e83697417e3f6c7a7ea7db49954a9715c2"
+   "file": "packages/com.ajie.islandexit-1.0.8.json",
+   "sha256": "de616ccba871e19c73d24f3f3f83a77803b3a038c1856cb0f08feb95dcbeab38"
   }
  ]
 }
