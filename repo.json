@@ -323,12 +323,12 @@
   {
    "id": "com.ajie.islandexit",
    "name": "退出收进灵动岛 · IslandExit",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "author": "Muse 为阿杰制作",
-   "description": "实验版 1.0.4：只退出回桌面触发。抓 App 窗口快照收缩进灵动岛；修收尾闪跳（末帧保持+提前淡出+圆角裁成岛形+transform缩放）。抓不到快照时透明细边框。默认 0.45 秒。",
+   "description": "实验版 1.0.5：改系统转场本身，不再覆盖层。退出时把系统 zoom-down 的落点 targetFrame 换成灵动岛，窗口连贯收进岛；打开保持原样。未真机验证，没效果发日志 IslandExit: modifier 那行。",
    "section": "外观动画",
-   "file": "packages/com.ajie.islandexit-1.0.4.json",
-   "sha256": "beeb0f113b5441c7e6333f506e4c28bd2834c15cdc0ca170a9123b7485ee262f"
+   "file": "packages/com.ajie.islandexit-1.0.5.json",
+   "sha256": "f6a71715adc7f21efb3cc1f65c997a654b0d1d4f64cd6331ae31c90462feed78"
   }
  ]
 }
