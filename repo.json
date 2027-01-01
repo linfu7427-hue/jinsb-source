@@ -323,12 +323,12 @@
   {
    "id": "com.ajie.islandexit",
    "name": "退出收进灵动岛 · IslandExit",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": "Muse 为阿杰制作",
-   "description": "实验版 1.0.2：只退出回桌面触发，打开 App 不再误触发。App 退出回桌面时播放全屏框向灵动岛收缩消失的覆盖层动画。改不了系统转场落点，这是覆盖层假动画。装好注入 SpringBoard，日志搜 IslandExit。",
+   "description": "实验版 1.0.3：只退出回桌面触发。转场开始时抓 App 窗口快照（带内容）收缩进灵动岛；抓不到快照时只播透明细边框，不再黑框挡画面。动画默认 0.45 秒。装好注入 SpringBoard，日志搜 IslandExit capture。",
    "section": "外观动画",
-   "file": "packages/com.ajie.islandexit-1.0.2.json",
-   "sha256": "5651f62bf89844ac09f2c76787cee631c24d4e26dcf0f4e5d1de0d7a49346ce6"
+   "file": "packages/com.ajie.islandexit-1.0.3.json",
+   "sha256": "76569b7c0ee3a5efe6286279d44daef2a906d54482f881b13b5dbe9a78bce944"
   }
  ]
 }
