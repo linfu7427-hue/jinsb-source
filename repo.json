@@ -323,12 +323,12 @@
   {
    "id": "com.ajie.islandexit",
    "name": "退出收进灵动岛 · IslandExit",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": "Muse 为阿杰制作",
-   "description": "实验版 1.0.5：改系统转场本身，不再覆盖层。退出时把系统 zoom-down 的落点 targetFrame 换成灵动岛，窗口连贯收进岛；打开保持原样。未真机验证，没效果发日志 IslandExit: modifier 那行。",
+   "description": "实验版 1.0.6：按日志修方向判断，direction=1 为退出，预创建时就把落点缓存成灵动岛；打开保持原样。未真机验证。",
    "section": "外观动画",
-   "file": "packages/com.ajie.islandexit-1.0.5.json",
-   "sha256": "f6a71715adc7f21efb3cc1f65c997a654b0d1d4f64cd6331ae31c90462feed78"
+   "file": "packages/com.ajie.islandexit-1.0.6.json",
+   "sha256": "8d7ac0382aa1d00c5b55bd46b6c15795419ff8508f2c6fe4d54759ddb2a056ba"
   }
  ]
 }

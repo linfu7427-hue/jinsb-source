@@ -1,0 +1,39 @@
+{
+ "id": "com.ajie.islandexit",
+ "name": "退出收进灵动岛 · IslandExit",
+ "version": "1.0.6",
+ "author": "Muse 为阿杰制作",
+ "description": "实验版 1.0.6：按日志修方向判断，direction=1 为退出，预创建时就把落点缓存成灵动岛；打开保持原样。未真机验证。",
+ "section": "外观动画",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "islandWidth",
+   "title": "灵动岛宽度",
+   "kind": "slider",
+   "default": 126,
+   "min": 80,
+   "max": 220,
+   "step": 1
+  },
+  {
+   "key": "islandY",
+   "title": "灵动岛上边距",
+   "kind": "slider",
+   "default": 11,
+   "min": 0,
+   "max": 40,
+   "step": 1
+  },
+  {
+   "kind": "note",
+   "title": "1.0.6 系统转场版。退出试，没效果把日志 IslandExit: modifier 发我。"
+  }
+ ],
+ "script": "// IslandExit 1.0.6 - 改系统转场本身, 不再覆盖层快照。\n// 原理: 退出回桌面时系统用 SBFullScreenToHomeIconZoomSwitcherModifier\n// 把 App 窗口 zoom down 到图标 frame (targetFrame)。本版 hook 它的\n// initWithTransitionID:targetFrame:appLayout:direction:, 退出时把\n// targetFrame 换成灵动岛 frame, 系统自己的转场就连贯收进岛。\n// 打开 (zoom up) 不换, 保持原样。方向判据: modifier 创建时前台是\n// 真 App = 退出; 前台是桌面/nil = 打开。direction 原值打日志核对。\n// 兜底: 无 targetFrame 的 init 走 delegate 查询, hook\n// SBFluidSwitcherViewController 的 homeScreenIconFrame/iconImageFrame/\n// scale/cornerRadius, 仅退出窗口期内返回岛参数。\nlet running = true;\nlet exitUntil = 0;\nlet initExit = false; // direction=1 modifier 创建期间为 true\nfunction read(obj, sel) { try { return obj && obj.call(\"respondsToSelector:\", sel) ? obj.call(sel) : null; } catch (e) { return null; } }\nfunction frontmost() {\n  try {\n    const app = cls(\"UIApplication\").sharedApplication();\n    let fa = null;\n    try { if (app.respondsToSelector_(\"sb_frontmostApplication\")) fa = app.sb_frontmostApplication(); } catch (e) {}\n    if (!fa) { try { if (app.respondsToSelector_(\"_accessibilityFrontMostApplication\")) fa = app._accessibilityFrontMostApplication(); } catch (e) {} }\n    if (!fa) return null;\n    const bid = read(fa, \"bundleIdentifier\") || read(fa, \"displayIdentifier\");\n    return bid ? String(bid) : null;\n  } catch (e) { return null; }\n}\nconst isRealApp = bid => !!bid && bid !== \"com.apple.springboard\";\nfunction islandFrame() {\n  const w = (typeof device !== \"undefined\" && device.width) ? device.width : 402;\n  let iw = Number(pref(\"islandWidth\")); if (!(iw >= 80 && iw <= 220)) iw = 126;\n  let iy = Number(pref(\"islandY\")); if (!(iy >= 0 && iy <= 40)) iy = 11;\n  return [(w - iw) / 2, iy, iw, 37];\n}\nfunction exitingNow() { return running && !!pref(\"enabled\") && (initExit || Date.now() < exitUntil); }\ntry {\n  hook(\"SBFullScreenToHomeIconZoomSwitcherModifier\",\n    \"initWithTransitionID:targetFrame:appLayout:direction:\",\n    (self, orig, tid, targetFrame, layout, direction) => {\n      const fm = frontmost();\n      const exiting = running && !!pref(\"enabled\") && (Number(direction) === 1 || isRealApp(fm));\n      log(\"IslandExit: modifier init direction\", direction, \"frontmost\", fm, \"target\", JSON.stringify(targetFrame), \"exiting\", exiting);\n      if (exiting) {\n        exitUntil = Date.now() + 1500;\n        const r = orig(tid, islandFrame(), layout, direction);\n        try { self.setShouldMatchMoveToIconView_(false); } catch (e) {}\n        try { self.setShouldUpdateIconViewVisibility_(false); } catch (e) {}\n        log(\"IslandExit: targetFrame -> island\", JSON.stringify(islandFrame()));\n        return r;\n      }\n      return orig(tid, targetFrame, layout, direction);\n    });\n  hook(\"SBFullScreenToHomeIconZoomSwitcherModifier\",\n    \"initWithTransitionID:appLayout:direction:\",\n    (self, orig, tid, layout, direction) => {\n      const fm = frontmost();\n      // 日志实证: direction 0=打开 zoom up, 1=退出 zoom down;\n      // 两者都在打开时预创建, icon frame 在 init 内查询并缓存,\n      // 所以必须在 direction=1 的 init 期间就让查询返回岛 frame。\n      const exiting = running && !!pref(\"enabled\") && Number(direction) === 1;\n      log(\"IslandExit: modifier init(noFrame) direction\", direction, \"frontmost\", fm, \"exiting\", exiting);\n      if (exiting) initExit = true;\n      let r;\n      try { r = orig(tid, layout, direction); } finally { initExit = false; }\n      if (exiting) {\n        try { self.setShouldMatchMoveToIconView_(false); } catch (e) {}\n        try { self.setShouldUpdateIconViewVisibility_(false); } catch (e) {}\n      }\n      return r;\n    });\n} catch (e) { log(\"IslandExit: modifier hook error\", String(e)); }\ntry {\n  const frameHook = name => hook(\"SBFluidSwitcherViewController\", name, (self, orig, layout) => {\n    const origFrame = orig(layout);\n    if (exitingNow()) {\n      log(\"IslandExit:\", name, JSON.stringify(origFrame), \"-> island\");\n      return islandFrame();\n    }\n    return origFrame;\n  });\n  frameHook(\"homeScreenIconFrameForAppLayout:\");\n  frameHook(\"iconImageFrameForAppLayout:\");\n  hook(\"SBFluidSwitcherViewController\", \"homeScreenIconScaleForAppLayout:\", (self, orig, layout) => {\n    const s = orig(layout);\n    if (exitingNow()) { const w = (device && device.width) || 402; log(\"IslandExit: iconScale\", s, \"->\", islandFrame()[2] / w); return islandFrame()[2] / w; }\n    return s;\n  });\n  hook(\"SBFluidSwitcherViewController\", \"homeScreenIconCornerRadiusForAppLayout:\", (self, orig, layout) => {\n    const r = orig(layout);\n    if (exitingNow()) { log(\"IslandExit: iconCornerRadius\", r, \"-> 18.5\"); return 18.5; }\n    return r;\n  });\n  // 转场方向确认/清旗: 打开立刻清, 防误改打开落点\n  hook(\"SBFluidSwitcherViewController\",\n    \"layoutStateTransitionCoordinator:transitionDidBeginWithTransitionContext:\",\n    (self, orig, coordinator, context) => {\n      orig();\n      try {\n        const home = st => { try { return !!(st && st.effectivelyRepresentsHomeScreen()); } catch (e) { return false; } };\n        const toHome = home(context.toLayoutState()), fromHome = home(context.fromLayoutState());\n        log(\"IslandExit: transition fromHome\", fromHome, \"toHome\", toHome);\n        if (toHome && !fromHome) exitUntil = Date.now() + 1500;\n        else if (fromHome && !toHome) exitUntil = 0;\n      } catch (e) {}\n    });\n} catch (e) { log(\"IslandExit: switcher hook error\", String(e)); }\nonSwitch(on => { running = !!on; if (!running) exitUntil = 0; });\nlog(\"IslandExit 1.0.6 loaded (system transition targetFrame -> island, no overlay)\");\n"
+}
