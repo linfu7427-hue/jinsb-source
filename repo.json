@@ -329,6 +329,16 @@
    "section": "外观动画",
    "file": "packages/com.ajie.islandexit-1.0.8.json",
    "sha256": "de616ccba871e19c73d24f3f3f83a77803b3a038c1856cb0f08feb95dcbeab38"
+  },
+  {
+   "id": "local.duobar.capsule.dualsim",
+   "name": "双卡胶囊·原色版 · DuoBar",
+   "version": "1.2.5",
+   "author": "Lober26 · 007over汉化 · 原色改",
+   "description": "保留双卡胶囊形状、双卡信号、Wi-Fi/网络类型和百分比，进度环改原色跟系统状态栏（白/黑）：充电不绿、低电量模式不黄、低电不红，VPN/Battery Mood 也不染色。覆盖更新同 id，设置保留；与原版二选一，装这个就不用再开 007 源的双卡胶囊。",
+   "section": "状态栏",
+   "file": "packages/local.duobar.capsule.dualsim-1.2.5.json",
+   "sha256": "7a1d118fa247d16af3c338d1c90b3da6088a988c826419c8de55656ecc00f302"
   }
  ]
 }
