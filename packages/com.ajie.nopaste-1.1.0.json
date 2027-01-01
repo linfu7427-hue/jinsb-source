@@ -1,0 +1,21 @@
+{
+  "id": "com.ajie.nopaste",
+  "name": "去粘贴横幅 NoPaste",
+  "version": "1.1.0",
+  "author": "Muse 为阿杰制作",
+  "description": "去掉「粘贴自」横幅（如 suggestd - 粘贴自 LiveContainer）和允许粘贴弹窗。横幅由 druid 发出，jinsb 在 SpringBoard 显示端拦截隐藏。测试版未真机验证；没效果发日志 NoPaste 那几行。",
+  "section": "系统",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "启用",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "kind": "note",
+      "title": "更新后划掉 jinsb 重开注入，再复制粘贴试。日志搜 NoPaste。"
+    }
+  ],
+  "script": "\n// NoPaste 1.1.0 - 去粘贴横幅 + 允许粘贴弹窗\n// 查证: 「suggestd - 粘贴自: LiveContainer」是粘贴板隐私横幅, 不是允许弹窗。\n// NoPastedFrom (brendonjkding) 在 druid 进程 hook DRPasteAnnouncer /\n// DRRemotePasteAnnouncer announcePaste: 发横幅; jinsb 只注入 SpringBoard,\n// 够不到 druid, 所以在显示端拦: 横幅标签文字出现就隐藏其胶囊容器。\n// 允许弹窗仍走 NoPasteAlerts16 的 SBAlertItem _alertSource==\"pasted\"。\nlet running=true;\nfunction on(){return running;}\nconst PAT=/粘贴自|Pasted from|Pasting from|粘贴自：|貼り付け元/i;\nfunction read(o,s){try{return o&&o.respondsToSelector_(s)?o.call(s):null;}catch(e){return null;}}\nfunction hideBanner(label,text){\n  try{\n    let v=label, target=label;\n    for(let i=0;i<6;i++){\n      const sup=read(v,\"superview\"); if(!sup) break;\n      const b=read(sup,\"bounds\");\n      // 胶囊容器: 高<90 且宽<屏宽; 再往上是整窗就停\n      if(Array.isArray(b)&&b[3]>0&&b[3]<90&&b[2]>80) target=sup; else break;\n      v=sup;\n    }\n    target.setHidden_(true);\n    try{target.setAlpha_(0);}catch(e){}\n    log(\"NoPaste: banner hidden\",text,\"container\",String(target).split(\":\")[0]);\n    // 横幅视图可能被复用, 2.5秒后恢复, 下次再拦\n    after(2.5,()=>{try{target.setHidden_(false);target.setAlpha_(1);}catch(e){}});\n  }catch(e){log(\"NoPaste: hide error\",String(e));}\n}\nfunction checkLabel(label,text){\n  if(!on()||!text) return;\n  const t=String(text);\n  if(PAT.test(t)) hideBanner(label,t);\n}\n// 1) 标签文字一设置就拦 (横幅在 SpringBoard 显示)\nfor(const clsName of [\"UILabel\"]){\n  try{hook(clsName,\"setText:\",(self,orig,text)=>{orig(text);checkLabel(self,text);});}\n  catch(e){log(\"NoPaste: hook setText error\",String(e));}\n  try{hook(clsName,\"setAttributedText:\",(self,orig,at)=>{\n    orig(at);\n    let t=null; try{t=at&&at.string?at.string():null;}catch(e){}\n    checkLabel(self,t);\n  });}catch(e){}\n}\n// 2) 若 druid 的 announcer 类在 SpringBoard 也存在, 直接吞掉\nfor(const clsName of [\"DRPasteAnnouncer\",\"DRRemotePasteAnnouncer\"]){\n  try{\n    if(cls(clsName)){\n      hook(clsName,\"announcePaste:\",(self,orig,arg)=>{\n        if(on()){log(\"NoPaste: announcePaste suppressed\",clsName);return;}\n        return orig(arg);\n      });\n      log(\"NoPaste: announcer hooked\",clsName);\n    } else log(\"NoPaste: announcer absent in SpringBoard\",clsName);\n  }catch(e){log(\"NoPaste: announcer hook error\",clsName,String(e));}\n}\n// 3) 允许粘贴弹窗 (原 1.0.0 逻辑保留)\ntry{\nhook(\"+SBAlertItem\",\"activateAlertItem:\",function(self,orig,item){\n  try{\n    if(on()&&item){\n      let isAlert=false;\n      try{const c=cls(\"SBUserNotificationAlert\");isAlert=!!(c&&item.isKindOfClass_(c));}catch(e){}\n      if(isAlert){\n        let src=null; try{src=item.valueForKey_(\"_alertSource\");}catch(e){}\n        if(src===\"pasted\"){\n          log(\"NoPaste: suppressed paste alert\");\n          try{item._setActivated_(false);}catch(e){}\n          try{item._sendResponseAndCleanUp_(true);}catch(e){}\n          return;\n        }\n      }\n    }\n  }catch(e){log(\"NoPaste error: \"+e);}\n  return orig(item);\n});\n}catch(e){log(\"NoPaste: alert hook error\",String(e));}\nonSwitch(v=>{running=!!v;});\nlog(\"NoPaste 1.1.0 loaded\");\n"
+}
