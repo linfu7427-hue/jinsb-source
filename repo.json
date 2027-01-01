@@ -353,12 +353,12 @@
     {
       "id": "com.ajie.nojump",
       "name": "桌面书签零跳转 · NoJump",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Muse 为阿杰制作",
-      "description": "实验版：拦截 WebClip/桌面书签图标点击，直接打开容器启动链接，跳过 Safari/快捷指令中转。容器本身仍须启动。没效果发日志 NoJump: tap 那行。",
+      "description": "实验版1.0.1：用 UIWebClip pageURL 取书签链接，拦截点击直接打开容器启动链接，跳过中转。容器本身仍须启动。没效果发日志 NoJump: tap 那行。",
       "section": "桌面图标",
-      "file": "packages/com.ajie.nojump-1.0.0.json",
-      "sha256": "54f55f722da90b9986c7dfd3ccfd137251185905a3d1e05f9825e2e49d7368b8"
+      "file": "packages/com.ajie.nojump-1.0.1.json",
+      "sha256": "2ad4b798aa5287d897eea21c08e1c4c626405965e508647719f143821a6afdd0"
     }
   ]
 }
