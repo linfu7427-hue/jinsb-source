@@ -660,12 +660,12 @@
   {
    "id": "com.ajie.shotisland",
    "name": "截图归岛 · ScreenshotIsland",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": "Muse 为阿杰制作（GLM+千问参谋）",
-   "description": "截图整屏连贯收进灵动岛（退出收岛同款），无金光，隐藏左下角预览。未真机验证。",
+   "description": "截图整屏连贯收进岛，扫窗口隐藏左下角预览。未真机验证。",
    "section": "外观动画",
-   "file": "packages/com.ajie.shotisland-1.0.3.json",
-   "sha256": "5faf0dbae58ec0d89f0371f3e0aa8d06fc396c4ec3fcfcc2e53196511d7e9380"
+   "file": "packages/com.ajie.shotisland-1.0.4.json",
+   "sha256": "34ea0654ad27a40d70dcd1b4d30a292370ebe08485b4ab08aa39ff86115008ef"
   }
  ]
 }
