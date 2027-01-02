@@ -5,56 +5,56 @@
   {
    "id": "com.ajie.global120hz",
    "name": "Global120Hz",
-   "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。",
-   "version": "1.0",
+   "description": "Cyanide已内置Force120全局,本插件仅检测记录;无hook改不了帧率请求",
+   "version": "1.1",
    "author": "Muse",
    "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.global120hz-1.0.js"
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.global120hz-1.1.js"
   },
   {
    "id": "com.ajie.nopaste",
    "name": "去粘贴横幅 NoPaste",
-   "description": "去掉「粘贴自」横幅（如 suggestd - 粘贴自 LiveContainer）和允许粘贴弹窗。横幅由 druid 发出，jinsb 在 SpringBoard 显示端拦截隐藏。测试版未真机验证；没效果发日志 NoPaste 那几行。",
-   "version": "1.1.0",
+   "description": "Cyanide轮询近似版未真机验证;横幅在druid进程大概率拦不到",
+   "version": "1.2.0",
    "author": "Muse 为阿杰制作",
    "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nopaste-1.1.0.js"
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nopaste-1.2.0.js"
   },
   {
    "id": "com.ajie.islandexit",
    "name": "退出收进灵动岛 · IslandExit",
-   "description": "1.0.8 系统原生版：查 SpringBoard 头文件后重做。不再改图标落点（那是拉伸闪跳的根源），改为让系统判定每个 App 都是灵动岛转场目标，退出/打开走系统自带 SBFullScreenToHomeSystemApertureSwitcherModifier 网格形变收进岛，几何时序全由系统算。未真机验证；没效果发日志 IslandExit: apertureTarget / apertureModifier 两行。",
-   "version": "1.0.8",
+   "description": "Cyanide无hook API,做不到,占位无效果,请用jinsb版",
+   "version": "1.1.0",
    "author": "Muse 为阿杰制作",
    "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit-1.0.8.js"
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit-1.1.0.js"
   },
   {
    "id": "local.duobar.capsule.dualsim",
    "name": "双卡胶囊·原色版 · DuoBar",
-   "description": "保留双卡胶囊形状、双卡信号、Wi-Fi/网络类型和百分比，进度环改原色跟系统状态栏（白/黑）：充电不绿、低电量模式不黄、低电不红，VPN/Battery Mood 也不染色。覆盖更新同 id，设置保留；与原版二选一，装这个就不用再开 007 源的双卡胶囊。",
-   "version": "1.2.5",
+   "description": "Cyanide无结构体/hook,做不到,占位无效果,请用jinsb版",
+   "version": "1.3.0",
    "author": "Lober26 · 007over汉化 · 原色改",
    "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/local.duobar.capsule.dualsim-1.2.5.js"
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/local.duobar.capsule.dualsim-1.3.0.js"
   },
   {
    "id": "io.github.mattisklein.seconds.bar",
    "name": "状态栏秒数 · Seconds 常显版",
-   "description": "常显版：注入后一直显示秒数，不用点时钟、无自动恢复；锁屏解锁、空间暂时不足后自动恢复显示。秒数变化时柔和淡入淡出（opacity 0.75→1，0.8秒 easeInOut，无翻页）。点时钟可临时隐藏，再点恢复。（同类「状态栏时钟日期」7选1，勿同时启用）",
-   "version": "0.2.6",
+   "description": "Cyanide轮询近似版未真机验证",
+   "version": "0.3.0",
    "author": "mattisklein · 007over汉化",
    "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/io.github.mattisklein.seconds.bar-0.2.6.js"
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/io.github.mattisklein.seconds.bar-0.3.0.js"
   },
   {
    "id": "com.ajie.nojump",
    "name": "桌面书签零跳转 · NoJump",
-   "description": "实验版1.0.1：用 UIWebClip pageURL 取书签链接，拦截点击直接打开容器启动链接，跳过中转。容器本身仍须启动。没效果发日志 NoJump: tap 那行。",
-   "version": "1.0.1",
+   "description": "Cyanide无点击hook,做不到,占位无效果,请用jinsb版",
+   "version": "1.1.0",
    "author": "Muse 为阿杰制作",
    "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nojump-1.0.1.js"
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nojump-1.1.0.js"
   }
  ]
 }
