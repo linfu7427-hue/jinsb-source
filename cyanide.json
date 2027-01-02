@@ -60,11 +60,11 @@
     {
       "id": "com.ajie.islandexit2",
       "name": "退出收进灵动岛 v2 · IslandExit",
-      "description": "原生灵动岛转场 hook 版：强制 SpringBoard 判定每个 App 都是灵动岛转场目标，退出/打开走系统自带 aperture 网格形变收进岛（不改 frame，避免拉伸）。未真机验证，看日志 IslandExit: apertureTarget / apertureModifier。",
-      "version": "2.0.0",
+      "description": "[说明包] Cyanide 的 JS API 只有 RemoteCall，不能拦截方法调用，无法实现灵动岛转场；此包不再注入 hook，装后在日志打印结论。真要用请用 jinsb 加载原版 IslandExit。",
+      "version": "3.0.0",
       "author": "Muse",
       "symbol": "puzzlepiece.extension",
-      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit2-2.0.0.js"
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit2-3.0.0.js"
     }
   ]
 }
