@@ -645,6 +645,17 @@
    "app": "com.cainiao.cnwireless",
    "file": "packages/com.ajie.cask3.cainiao-1.0.6.json",
    "sha256": "ed1996e2a9eccdcac26b4a3c134545bb5c21e82c721824e4b6a2b73a574b4522"
+  },
+  {
+   "id": "com.ajie.komitranslate",
+   "name": "Komi Store 英文帖子翻译 · KomiTranslate",
+   "version": "1.0.0",
+   "author": "Muse 为阿杰制作",
+   "description": "把 LiveContainer 里 Komi Store 的英文帖子/应用简介自动翻成中文。注入目标是 LC 本身（Komi 在容器进程里跑）：在 jinsb「应用」页选 LiveContainer 注入，再打开 Komi，英文长文本会逐条变中文。后台请求翻译接口不卡界面，同段只翻一次。测试版未真机验证；没效果发日志 KomiTranslate 开头几行。jinsb 一次最多注入 3 个 App，容器关掉失效。",
+   "section": "翻译",
+   "app": "com.kdt.livecontainer",
+   "file": "packages/com.ajie.komitranslate-1.0.0.json",
+   "sha256": "83be8b3c900bca1409e5a58c282ca87c6adeed067f4a9c2d93b72ddf863e032e"
   }
  ]
 }
