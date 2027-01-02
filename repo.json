@@ -660,12 +660,12 @@
   {
    "id": "com.ajie.shotisland",
    "name": "截图归岛 · ScreenshotIsland",
-   "version": "1.2.1",
+   "version": "1.3.0",
    "author": "Muse 为阿杰制作（GLM+千问参谋）",
    "description": "截图收岛研究版：类方法关预览+动画组。",
    "section": "外观动画",
-   "file": "packages/com.ajie.shotisland-1.2.1.json",
-   "sha256": "5d8bffa05c1ea0f8e2433d02ba5f62cb56642b780369396e7fdd6d9d12c4c17d"
+   "file": "packages/com.ajie.shotisland-1.3.0.json",
+   "sha256": "27fd137db31b74f7ad70a009631b9f1e90732f85a00c64cc59f3380538be4674"
   }
  ]
 }
