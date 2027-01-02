@@ -660,12 +660,12 @@
   {
    "id": "com.ajie.shotisland",
    "name": "截图归岛 · ScreenshotIsland",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": "Muse 为阿杰制作（GLM+千问参谋）",
-   "description": "截图后整屏碎成小块飞进灵动岛，岛膨胀亮起金色辉光，截图照常保存。Muse+GLM+千问商量版，未真机验证；没效果发日志 ShotIsland trigger/play 两行。",
+   "description": "截图后整屏碎成小块飞进灵动岛，岛膨胀亮金光。1.0.1修碎块不显示。未真机验证。",
    "section": "外观动画",
-   "file": "packages/com.ajie.shotisland-1.0.0.json",
-   "sha256": "bdc07490620456631702241e3dde795c66b73771e084be6b7905d82419800304"
+   "file": "packages/com.ajie.shotisland-1.0.1.json",
+   "sha256": "be78972c07573b1c9a9e5f86f8f1f83212bcfbc3736c11d7af02507be832ff13"
   }
  ]
 }
