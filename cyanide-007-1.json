@@ -1,0 +1,1716 @@
+{
+ "repoName": "007over汉化合集（Cyanide版 1/2）",
+ "author": "007over汉化 · 格式转换",
+ "tweaks": [
+  {
+   "id": "com.34306.duobar",
+   "name": "状态栏胶囊 · 三合一状态栏 · DuoBar",
+   "description": "iPhone Duo 风格的圆形电池、Wi-Fi、蜂窝网络及飞行模式综合指示器。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：电池 battery 电量 主题 theme 状态栏与灵动岛 statusbar",
+   "version": "2.0-beta.1-zh1",
+   "author": "34306 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.34306.duobar.js"
+  },
+  {
+   "id": "springboardaccents.lowbatteryclock",
+   "name": "低电量时钟 · Low Battery Clock",
+   "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。 关键词：电池 锁屏 lockscreen 状态栏 状态栏与灵动岛 statusbar",
+   "version": "0.1.1-zh1",
+   "author": "xnucade · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/springboardaccents.lowbatteryclock.js"
+  },
+  {
+   "id": "com.lhhlzz.duobarring.dualsim",
+   "name": "状态栏胶囊 · 双卡版 · DuoBar Ring",
+   "description": "安装会自动启用。已撤下的另一款双卡版 1.0.0 曾有注入后重启的反馈。本版尚未真机验证。\n双卡信号分两排显示。灵动岛占用空间时，圆环中央仍按当前网络显示 Wi-Fi 图标或蜂窝制式。系统状态栏指示 VPN 已连接时，环内的 Wi-Fi、4G、LTE、5G 和 5Gᴬ 标记变绿，断开后恢复原色。无法识别制式时显示「—」。请先移除已撤下的 1.0.0，停用其他 DuoBar 和电池样式插件。\n双卡版作者 lhhlzz。基于 DuoBar Ring 1.1.0，设计灵感来自 34306 的 DuoBar。\n原作者 Lober26 · 上游仓库 https://github.com/LoberJailed/Lober26-Source（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：VPN 电池 battery 电量 图标 icon 灵动岛 island 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.1.2",
+   "author": "lhhlzz",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lhhlzz.duobarring.dualsim.js"
+  },
+  {
+   "id": "local.duobar.capsule.dualsim",
+   "name": "状态栏胶囊 · ★最优 双卡胶囊 · DuoBar",
+   "description": "★最优推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示、电量变色联动（装 Battery Mood 才变色）；与 VPNIndicator 联动，VPN 连接时网络文字/Wi-Fi 图标同步变绿。）（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：隐藏 hide VPN 电池 battery 电量 图标 icon 清理 灵动岛 island 状态栏",
+   "version": "1.2.4-zh6",
+   "author": "Lober26 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/local.duobar.capsule.dualsim.js"
+  },
+  {
+   "id": "com.lober26.clockfix",
+   "name": "状态栏时钟 · 双行时钟修复 · 2nd Clock Fix",
+   "description": "切换应用时保持时间和日期大小一致。启用第二个双行时钟，并在两个插件中设定一致的大小。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：锁屏 lockscreen 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0.0-zh1",
+   "author": "Lober26 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lober26.clockfix.js"
+  },
+  {
+   "id": "com.skylo.batterybuddy",
+   "name": "电池样式 · 可爱电池表情 · BatteryBuddy",
+   "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电量 图标 icon 锁屏 lockscreen 状态栏 状态栏与灵动岛",
+   "version": "0.2-zh1",
+   "author": "Alexandra、Neil Sardesai · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.skylo.batterybuddy.js"
+  },
+  {
+   "id": "com.iosjs.wifiname",
+   "name": "名字 · Wi-Fi",
+   "description": "把状态栏 Wi-Fi 图标换成你自己写的文字或符号，支持纯文字、emoji+文字、纯符号、带括号等格式。 关键词：图标 icon 状态栏 状态栏与灵动岛 statusbar",
+   "version": "3.1",
+   "author": "iosjs",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.iosjs.wifiname.js"
+  },
+  {
+   "id": "com.lxr.pulseclock",
+   "name": "状态栏时钟 · 呼吸状态栏 · Pulse Clock",
+   "description": "让状态栏文字透明度呼吸脉动。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：透明 锁屏 lockscreen 状态栏与灵动岛 statusbar 时钟",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lxr.pulseclock.js"
+  },
+  {
+   "id": "com.xiemu.duobar",
+   "name": "状态栏胶囊 · 圆弧电量状态栏 · DuoBar",
+   "description": "在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：双卡 电池 battery 图标 icon 灵动岛 island 状态栏与灵动岛 statusbar",
+   "version": "1.1.20-zh1",
+   "author": "F1Z · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.xiemu.duobar.js"
+  },
+  {
+   "id": "com.yan.quietstatus",
+   "name": "安静状态栏（QuietStatus）",
+   "description": "⚠️注意 · 关闭状态栏返回上个 App 的胶囊，并关闭 20%/10% 低电量提醒弹窗。无设置，启用就生效，关闭即恢复。 关键词：电池 battery 电量 状态栏与灵动岛 statusbar",
+   "version": "1.0.0-zh1",
+   "author": "Yan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.yan.quietstatus.js"
+  },
+  {
+   "id": "com.lxr.rainbowbar",
+   "name": "彩虹状态栏 · Rainbow Bar",
+   "description": "状态栏所有元素以平滑的 HSB 色相循环变色。 关键词：状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lxr.rainbowbar.js"
+  },
+  {
+   "id": "com.houdini27.batterypill",
+   "name": "电池样式 · 悬浮电池胶囊 · BatteryPill",
+   "description": "⚠️实验性 · 在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电量 状态栏 状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.batterypill.js"
+  },
+  {
+   "id": "com.lxr.fliptime",
+   "name": "时钟翻转 · Flip Time",
+   "description": "将时钟文字旋转 180 度倒着显示。 关键词：状态栏 状态栏与灵动岛 clock",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lxr.fliptime.js"
+  },
+  {
+   "id": "com.leslie.nethudplus",
+   "name": "网速显示 · 样式 · NetHUD+",
+   "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：透明 网速 流量 主题 theme 状态栏 状态栏与灵动岛",
+   "version": "1.2",
+   "author": "Leslie & Muse",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.leslie.nethudplus.js"
+  },
+  {
+   "id": "aoiw.dynamicisland",
+   "name": "灵动岛 · Dynamic Island",
+   "description": "在刘海处显示灵动岛风格状态胶囊：时间、信号、Wi-Fi 与电池。 关键词：电池 battery 电量 状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "Aoiw · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/aoiw.dynamicisland.js"
+  },
+  {
+   "id": "com.m3trika.islandoffset",
+   "name": "灵动岛偏移 · 灵动岛下移 · Island Offset",
+   "description": "⚠️实验性 · 竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。（同类「灵动岛偏移」3 选 1，勿同时启用） 关键词：实验 状态栏与灵动岛",
+   "version": "0.5.2-zh1",
+   "author": "m3trika · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.m3trika.islandoffset.js"
+  },
+  {
+   "id": "cn.llld.ldd",
+   "name": "灵动岛偏移 · ★最优 灵动岛偏移",
+   "description": "★最优推荐 · 调节灵动岛（SBSystemApertureWindow）的左右/上下偏移，以及大小（transform 的 a/d 值）。（同类「灵动岛偏移」3 选 1，勿同时启用） 关键词：island 状态栏与灵动岛",
+   "version": "1.2",
+   "author": "来了老弟",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/cn.llld.ldd.js"
+  },
+  {
+   "id": "com.amania.islandoffset",
+   "name": "灵动岛偏移 · IslandOffset",
+   "description": "把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。（同类「灵动岛偏移」3 选 1，勿同时启用） 关键词：状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "amania · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.amania.islandoffset.js"
+  },
+  {
+   "id": "com.johnherry.dynamicislandliquidglass",
+   "name": "灵动岛去黑底 · Dynamic Island Liquid Glass",
+   "description": "去掉灵动岛的黑底、玻璃层、阴影和所有覆盖层（录屏时也生效），可选完全隐藏灵动岛。 关键词：隐藏 hide 透明 图标 icon 状态栏与灵动岛",
+   "version": "1.4-zh1",
+   "author": "John Herry · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johnherry.dynamicislandliquidglass.js"
+  },
+  {
+   "id": "com.local.islandbreath",
+   "name": "灵动岛地形纹理 · Island Topo",
+   "description": "⚠️实验性 · 在灵动岛显示地形线条，支持多种主题；以当前设置实际提供的主题为准。 关键词：主题 theme 实验 状态栏与灵动岛",
+   "version": "4.3-zh1",
+   "author": "佚名 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.local.islandbreath.js"
+  },
+  {
+   "id": "com.hann.glassisland",
+   "name": "灵动岛液态玻璃 · GlassIsland",
+   "description": "在 iOS 27.0–27.2.1 上把灵动岛变成半透明液态玻璃。 关键词：透明 状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.hann.glassisland.js"
+  },
+  {
+   "id": "com.yangjiii.island",
+   "name": "灵动岛通知 · Notisland",
+   "description": "★推荐 · 通知显示在灵动岛上，用灵动岛自身元素绘制：左侧图标、右侧应用名，展开时显示标题和内容。点按打开通知。（与 F1Z 版灵动岛通知功能相同，二选一） 关键词：隐藏 hide 图标 icon 主题 theme 状态栏与灵动岛 notification",
+   "version": "1.0-zh2",
+   "author": "YangJiiii · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.yangjiii.island.js"
+  },
+  {
+   "id": "com.xiemu.notisland",
+   "name": "灵动岛通知（F1Z 版） · Notisland",
+   "description": "在灵动岛中显示通知：左侧应用图标、右侧应用名，展开时显示标题和内容。点击可打开该通知。（与 YangJiiii 版灵动岛通知功能相同，二选一） 关键词：notification 状态栏与灵动岛 图标 icon",
+   "version": "1.0.6-zh1",
+   "author": "F1Z · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.xiemu.notisland.js"
+  },
+  {
+   "id": "springboardaccents.quietbar",
+   "name": "状态栏隐藏 · 状态栏信号淡化 · Quiet Bar",
+   "description": "降低状态栏 Wi-Fi 及蜂窝信号指示器的不透明度。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：透明 状态栏与灵动岛 statusbar 隐藏 hide",
+   "version": "0.1.1-zh1",
+   "author": "xnucade · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/springboardaccents.quietbar.js"
+  },
+  {
+   "id": "com.houdini27.statusplus",
+   "name": "状态栏隐藏 · 状态栏元素控制 · StatusPlus",
+   "description": "⚠️实验性 · 状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：隐藏 hide 电池 battery 电量 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.statusplus.js"
+  },
+  {
+   "id": "com.lxr.ghostbar",
+   "name": "状态栏隐藏 · ★最优 Ghost Bar",
+   "description": "★最优推荐 · 选择性隐藏状态栏中的单个元素。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lxr.ghostbar.js"
+  },
+  {
+   "id": "com.custom.sbsize",
+   "name": "状态栏尺寸 · SBSize",
+   "description": "调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。 关键词：VPN 电池 battery 电量 图标 icon 状态栏与灵动岛 statusbar 控制中心 cc 时钟 clock",
+   "version": "2.2-zh1",
+   "author": "H250604 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.custom.sbsize.js"
+  },
+  {
+   "id": "fr.perso.heuredate",
+   "name": "状态栏时钟 · 状态栏日期 · Heure et Date",
+   "description": "在状态栏时间下方显示日期，支持 17 种语言（含简体中文），各 App 中大小保持一致，可替代 2nd 与 2nd Clock Fix。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：锁屏 lockscreen 状态栏与灵动岛 statusbar 时钟 clock",
+   "version": "1.2-zh1",
+   "author": "YV5B0 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/fr.perso.heuredate.js"
+  },
+  {
+   "id": "com.charlesqin7.secondplus",
+   "name": "状态栏时钟 · 状态栏日期农历 · 2nd Plus",
+   "description": "在状态栏时钟下方显示日期，支持中文星期和农历；可选把内置 NetHUD 的网速写进同一个状态栏标签，第三行可只显示上传、只显示下载、两者或都不显示，并可显示 GlobalRefresh-PiP 的 120Hz 隐藏状态标记。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：隐藏 hide 网速 nethud 流量 锁屏 lockscreen 灵动岛 island 后台播放 状态栏与灵动岛 statusbar",
+   "version": "1.3.0-zh1",
+   "author": "charlesqin7 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.charlesqin7.secondplus.js"
+  },
+  {
+   "id": "com.you.statustint",
+   "name": "状态栏染色 · StatusTint",
+   "description": "把 SpringBoard 状态栏染成你选的颜色。 关键词：透明 主题 theme 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "R71il · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.you.statustint.js"
+  },
+  {
+   "id": "io.github.mattisklein.seconds.bar",
+   "name": "状态栏时钟 · ★最优 状态栏秒数 · Seconds",
+   "description": "★最优推荐 · 点按左上角时钟，秒数以原字体滑入旁边，相邻图标按需让位；再点一次恢复原显示。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 锁屏 lockscreen 状态栏与灵动岛 statusbar 字体 font 时钟 clock",
+   "version": "0.2.2-zh1",
+   "author": "mattisklein · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.mattisklein.seconds.bar.js"
+  },
+  {
+   "id": "com.houdini27.statuskit",
+   "name": "状态栏隐藏 · 工具 · StatusKit",
+   "description": "⚠️实验性 · 隐藏状态栏常见项目组（运营商/时间/电池）。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 statusbar 运营商 carrier",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.statuskit.js"
+  },
+  {
+   "id": "com.houdini27.statusbarcustomizer",
+   "name": "状态栏隐藏 · 状态栏项目隐藏 · StatusBarCustomizer",
+   "description": "⚠️实验性 · 隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 运营商 carrier",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.statusbarcustomizer.js"
+  },
+  {
+   "id": "com.lober26.duobar.ring",
+   "name": "状态栏胶囊 · 环形状态栏 · DuoBar Ring",
+   "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：电池 battery 电量 图标 icon 灵动岛 island 状态栏与灵动岛 statusbar",
+   "version": "1.1.0-zh1",
+   "author": "Lober26 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lober26.duobar.ring.js"
+  },
+  {
+   "id": "pink.rin.batterygif",
+   "name": "电池样式 · 电池 GIF 动画 · BatteryGIF",
+   "description": "⚠️注意 · 在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：animation 电量 文件夹 folder 图标 icon 灵动岛 island 状态栏 状态栏与灵动岛",
+   "version": "1.0.0-zh1",
+   "author": "SimplyRin · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/pink.rin.batterygif.js"
+  },
+  {
+   "id": "com.jbjfnb666.batterybuddy",
+   "name": "电池样式 · BatteryBuddy (script port)",
+   "description": "让状态栏电池变色：充电时绿色、低电量时红色、其余白色。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.batterybuddy.js"
+  },
+  {
+   "id": "com.port.batteryface",
+   "name": "电池样式 · 反色版 · BatteryBuddy (inverted)",
+   "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电量 锁屏 lockscreen 状态栏 状态栏与灵动岛 亮度 brightness",
+   "version": "0.3-zh1",
+   "author": "skylo、port · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.port.batteryface.js"
+  },
+  {
+   "id": "com.shef.batterytint",
+   "name": "电池样式 · 电池染色 · BatteryTint",
+   "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.batterytint.js"
+  },
+  {
+   "id": "com.jbjfnb666.vivy2",
+   "name": "电池样式 · 电池染色 · Vivy 2 (script port)",
+   "description": "将状态栏电池图标染成自选颜色。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：battery 电量 图标 icon 主题 theme 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.vivy2.js"
+  },
+  {
+   "id": "com.hann.battery26",
+   "name": "电池样式 · Battery26 iOS 26",
+   "description": "把状态栏电池换成 iOS 26 样式：描边圆角胶囊、按比例填充、内部无数字；充电绿色、低电量模式黄色、低电红色。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：透明 电量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
+   "version": "2.1-zh1",
+   "author": "Hann · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.hann.battery26.js"
+  },
+  {
+   "id": "com.houdini27.batterylab",
+   "name": "电池样式 · 电池百分比开关 · BatteryLab",
+   "description": "⚠️实验性 · 显示或隐藏状态栏电池百分比。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：隐藏 hide 电量 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.batterylab.js"
+  },
+  {
+   "id": "com.bvn.jinsb.batterydetails",
+   "name": "电池详情 · BVN • Chi tiết pin",
+   "description": "三击状态栏右上角查看电池信息，高级参数取决于 iOS 提供的数据。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：battery 电量 图标 icon 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0.1-zh2",
+   "author": "BVN · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.bvn.jinsb.batterydetails.js"
+  },
+  {
+   "id": "com.lxr.batterymood",
+   "name": "电池样式 · ★最优 电量变色 · Battery Mood",
+   "description": "★最优推荐 · 电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电池 图标 icon 主题 theme 状态栏 状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "lxreeeeeeeeenz · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lxr.batterymood.js"
+  },
+  {
+   "id": "com.mingzi.jinsb.lime-disable",
+   "name": "真灵动岛 · 禁止事件",
+   "description": "把系统状态胶囊从灵动岛上隐藏：录屏、定位、热点、蓝牙、面容、麦克风、充电、AirPods。移植自 ZhenLingDongDao 的 LimeDisableEvents（通知上岛部分需要运行时新建类与手势回调，超出 jinsb 能力，未包含）。 关键词：隐藏 hide 电池 battery 电量 手势 gesture 锁屏 lockscreen island 状态栏与灵动岛 通知",
+   "version": "1.0-zh1",
+   "author": "mingzi88066 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mingzi.jinsb.lime-disable.js"
+  },
+  {
+   "id": "com.local.thinbar",
+   "name": "细状态栏图标 · ThinBar",
+   "description": "让信号和 Wi-Fi 图标更细。 关键词：icon 状态栏与灵动岛 statusbar",
+   "version": "0.2.0-zh1",
+   "author": "Vastrilliant · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.local.thinbar.js"
+  },
+  {
+   "id": "com.charlesqin7.vpnindicator",
+   "name": "绿色指示 · VPNIndicator VPN",
+   "description": "VPN 连接时将 4G/5G 网络类型标识和 Wi-Fi 图标变为绿色，断开后恢复原色。 关键词：图标 icon 状态栏 状态栏与灵动岛",
+   "version": "1.1.1-zh1",
+   "author": "charlesqin7 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.charlesqin7.vpnindicator.js"
+  },
+  {
+   "id": "com.tian.netfont",
+   "name": "网速显示 · 网速字体 · NetFont",
+   "description": "给内置 NetHUD 网速换字体：大小、粗细可调。需先打开内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：nethud 流量 主题 theme 状态栏 状态栏与灵动岛",
+   "version": "1.1.1",
+   "author": "田",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.tian.netfont.js"
+  },
+  {
+   "id": "local.nethud.contrast",
+   "name": "网速显示 · ★最优 网速对比度 · NetHUD",
+   "description": "★最优推荐 · 按网速文字颜色搭配半透明底色，低开销 1s 节拍，支持最低 20% 不透明度、动态深浅色自适应与稳定态低频扫描。只使用内置 NetHUD 的顶部单行布局，无需安装 DuoBar。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：隐藏 hide 透明 流量 主题 theme 状态栏 状态栏与灵动岛",
+   "version": "1.3.2-zh1",
+   "author": "x-dr · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/local.nethud.contrast.js"
+  },
+  {
+   "id": "com.charlesqin7.nethudadaptive",
+   "name": "网速显示 · 网速颜色自适应 · NetHUD Adaptive",
+   "description": "让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：流量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0.3-zh1",
+   "author": "charlesqin7 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.charlesqin7.nethudadaptive.js"
+  },
+  {
+   "id": "com.lober26.duobar.capsule",
+   "name": "状态栏胶囊 · 胶囊状态栏 · DuoBar Capsule",
+   "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：电池 battery 电量 图标 icon 灵动岛 island 状态栏与灵动岛 statusbar",
+   "version": "1.1.0-zh1",
+   "author": "Lober26 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lober26.duobar.capsule.js"
+  },
+  {
+   "id": "com.lhhlzz.clockformat",
+   "name": "状态栏时钟 · 自定义时钟格式",
+   "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：角标 badge 红点 状态栏 状态栏与灵动岛 statusbar clock",
+   "version": "1.0.1",
+   "author": "lhhlzz",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lhhlzz.clockformat.js"
+  },
+  {
+   "id": "com.shef.carriertext",
+   "name": "运营商文字 · ★最优 自定义运营商 · CarrierText",
+   "description": "★最优推荐 · 在状态栏用自定义文字替代运营商名称（仿 Zeppelin）。（同类「运营商文字」3 选 1，勿同时启用） 关键词：状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.2-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.carriertext.js"
+  },
+  {
+   "id": "com.cyanide.carrieralias",
+   "name": "运营商文字 · 运营商名称自定义 · Carrier Alias",
+   "description": "在状态栏自定义运营商显示名称，支持双卡/eSIM；留空恢复真实名称。（同类「运营商文字」3 选 1，勿同时启用） 关键词：双卡 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.carrieralias.js"
+  },
+  {
+   "id": "com.iosjs.carriertext",
+   "name": "运营商文字 · 运营商文字",
+   "description": "把状态栏运营商文字换成你自己写的字，设置里随时改。（同类「运营商文字」3 选 1，勿同时启用） 关键词：状态栏 状态栏与灵动岛 statusbar carrier",
+   "version": "1.2",
+   "author": "iosjs",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.iosjs.carriertext.js"
+  },
+  {
+   "id": "local.jinsb.lsseconds",
+   "name": "锁屏秒数 · LSSeconds",
+   "description": "⚠️实验性 · 在锁屏与状态栏显示秒数，未经真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：隐藏 hide lockscreen 实验 状态栏 状态栏与灵动岛 statusbar 时钟 clock",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/local.jinsb.lsseconds.js"
+  },
+  {
+   "id": "com.shef.nobolt",
+   "name": "隐藏充电闪电 · NoBolt",
+   "description": "隐藏充电时电池图标内的闪电。 关键词：hide 电池 battery 电量 图标 icon 状态栏 状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.nobolt.js"
+  },
+  {
+   "id": "com.shef.nostatusbar",
+   "name": "状态栏隐藏 · 隐藏状态栏 · NoStatusBar",
+   "description": "在主屏幕和应用中完全隐藏状态栏。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 状态栏与灵动岛",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.nostatusbar.js"
+  },
+  {
+   "id": "com.shef.noclock",
+   "name": "状态栏隐藏 · 隐藏状态栏时间 · NoClock",
+   "description": "去除状态栏的时间显示。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 锁屏 lockscreen 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.noclock.js"
+  },
+  {
+   "id": "com.shef.nobattery",
+   "name": "状态栏隐藏 · 隐藏电池图标 · NoBattery",
+   "description": "隐藏状态栏电池图标，百分比保留。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电量 icon 状态栏 状态栏与灵动岛 statusbar",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.nobattery.js"
+  },
+  {
+   "id": "com.adnan120hz.alwaysshowdynamicisland",
+   "name": "灵动岛图片 · 灵动岛常显（纯黑）· Always Show Dynamic Island",
+   "description": "灵动岛位置常显一条纯黑色岛体。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
+   "version": "1.0.0-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.alwaysshowdynamicisland.js"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandcustomphoto",
+   "name": "灵动岛图片 · ★最优 灵动岛自定义图片 · Dynamic Island Custom Photo",
+   "description": "★最优推荐 · ⚠️注意 · 在设置里填图片 URL 或文件路径，灵动岛内常显该图片；注入前先注销。jinsb 没有选图器，推荐 16:9 宽图。填 URL 时会联网下载该图片。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛 下载 download",
+   "version": "1.1.1-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.dynamicislandcustomphoto.js"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislanddoraemon",
+   "name": "灵动岛图片 · 灵动岛哆啦A梦图片 · Dynamic Island Doraemon",
+   "description": "灵动岛内常显哆啦A梦、大雄与静香的图片。注入前先注销主屏幕。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
+   "version": "1.0.0-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.dynamicislanddoraemon.js"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandnaruto",
+   "name": "灵动岛图片 · 灵动岛火影忍者图片 · Dynamic Island Naruto",
+   "description": "灵动岛内常显火影忍者图片。注入前先注销主屏幕。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
+   "version": "1.0.1-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.dynamicislandnaruto.js"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandonepiece",
+   "name": "灵动岛图片 · 灵动岛海贼王图片 · Dynamic Island One Piece",
+   "description": "灵动岛内常显海贼王图片。注入前先注销主屏幕。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
+   "version": "1.0.0-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.dynamicislandonepiece.js"
+  },
+  {
+   "id": "com.adnan120hz.dynamicislandcredits",
+   "name": "灵动岛图片出处 · Dynamic Island Credits",
+   "description": "灵动岛图片系列插件的作者、图片出处与测试人员说明，打开设置即可阅读；本身不改变任何显示。",
+   "version": "1.0.2-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.dynamicislandcredits.js"
+  },
+  {
+   "id": "com.abs571.iconisland",
+   "name": "图标岛 · IconIsland",
+   "description": "图标岛合并版：三种模式——图标+文字（默认，紧凑两个图标，展开标题+正文）、仅图标（永不展开）、仅文字（原通知岛）。紧凑左图为消息图片/表情、右图为发消息的人头像，没有则用应用图标；点一下打开通知。背景风格可选磨砂玻璃（默认）/纯色/渐变/自定义图片（填链接时会联网加载该图片）。通知代码原作者 YangJiiii。（与 Notisland 同为灵动岛通知，勿同时启用） 关键词：灵动岛 通知 notification 图标",
+   "version": "2.0.2",
+   "author": "Muse",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.abs571.iconisland.js"
+  },
+  {
+   "id": "com.leslie.duobarjs",
+   "name": "Duo 状态栏",
+   "description": "DuoBar Ring 原版（Lober26）+ 原图标闪现修复版：iPhone Duo 同款状态栏圆环，可跟随灵动岛、锁定位置、显示电量百分比。（与 DuoBar 同类，勿同时启用） 关键词：statusbar",
+   "version": "2.7",
+   "author": "Lober26 Community / Muse 修复",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.leslie.duobarjs.js"
+  },
+  {
+   "id": "fr.yv5b0.barrebatterie",
+   "name": "电池条 · BatteryBar",
+   "description": "底部横条常显并按电量填充：主屏幕、应用内和锁屏都显示，颜色随电量变化。 关键词：锁屏 lockscreen 电量",
+   "version": "1.2-zh1",
+   "author": "YV5B0 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/fr.yv5b0.barrebatterie.js"
+  },
+  {
+   "id": "com.lsnguyen.ios26battery",
+   "name": "电池样式 · iOS 26 电池图标 · iOS 26 Battery",
+   "description": "iOS 27 上显示 iOS 26 样式电池图标：带电池帽的描边、填充比例、内部百分比，充电/低电量模式/低电量有不同颜色。经作者许可移植。（同类「电池变色/样式」13 选 1，勿同时启用） 关键词：电量 状态栏 statusbar 状态栏与灵动岛 icon",
+   "version": "1.0.1-zh1",
+   "author": "LSNguyen · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lsnguyen.ios26battery.js"
+  },
+  {
+   "id": "com.custom.liquidisland",
+   "name": "灵动岛液态玻璃 · Dynamic Liquid Glass",
+   "description": "灵动岛液态玻璃：独立玻璃层完全透明，移除黑色覆盖层、顶部渐变与遮摄像头的黑色胶囊（可在设置里保留胶囊、调渐变）。启用前请先注销主屏幕。（与同类灵动岛透明插件勿同时启用） 关键词：灵动岛 液态玻璃 透明 dynamic island liquid glass 状态栏与灵动岛",
+   "version": "1.2-zh1",
+   "author": "John Herry · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.custom.liquidisland.js"
+  },
+  {
+   "id": "com.urzex.glassisland",
+   "name": "玻璃灵动岛 · GlassIsland",
+   "description": "iOS 27.0–27.2.x 磨砂玻璃风格灵动岛：展开的岛带半透明模糊与细描边，通知横幅变成岛内顶部紧凑胶囊，岛与通知轮廓按 App 颜色发光约 3.5 秒。不建自己的窗口，只改现有岛与横幅视图，原生点按、滑动关闭、展开快速回复照常。 关键词：灵动岛 island 玻璃 glass 通知",
+   "version": "2.0.2-zh1",
+   "author": "urzex-cool · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.urzex.glassisland.js"
+  },
+  {
+   "id": "my.source.islandlyrics",
+   "name": "灵动岛歌词 · Island Lyrics",
+   "description": "系统级灵动岛歌词 0.46.0：液态玻璃低透明度改用系统标准磨砂玻璃并加较轻深色背板，接近控制中心玻璃；高透明度仍用清晰玻璃。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。（与 F1Z 版灵动岛歌词同类，二选一，勿同时启用） 关键词：灵动岛 歌词 lyrics 音乐 island ",
+   "version": "0.46.0",
+   "author": "QQ127",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/my.source.islandlyrics.js"
+  },
+  {
+   "id": "com.xiemu.islandlyrics",
+   "name": "灵动岛歌词 · IslandLyrics（F1Z版）",
+   "description": "在系统灵动岛里显示当前播放歌曲的实时歌词；优先系统上报歌词，没有时按歌名和歌手联网查询网易云歌词。⚠️注意：在线查询会向 music.163.com 发送歌名/歌手。（与 QQ127 的「灵动岛歌词」同类，二选一，勿同时启用） 关键词：灵动岛 歌词 lyrics 音乐 island F1Z ",
+   "version": "0.8.0",
+   "author": "F1Z",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.xiemu.islandlyrics.js"
+  },
+  {
+   "id": "io.github.justaiden9.driftclips",
+   "name": "动态壁纸 · Drift 锁屏过渡视频 · Drift Clips",
+   "description": "⚠️注意 · 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 壁纸 wallpaper lockscreen 锁屏与通知 video",
+   "version": "1.0.1-zh1",
+   "author": "Aiden · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.justaiden9.driftclips.js"
+  },
+  {
+   "id": "com.johnherry.vivostyle",
+   "name": "动态壁纸 · vivo风格锁屏壁纸 · VivoStyle",
+   "description": "vivo OriginOS 风格锁屏壁纸：倾斜手机翻卡切换图片（带转场效果），或循环视频背景。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：隐藏 hide 动画 animation 文件夹 folder wallpaper lockscreen 锁屏与通知 视频 video",
+   "version": "1.2-zh1",
+   "author": "John Herry · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johnherry.vivostyle.js"
+  },
+  {
+   "id": "com.skylo.lunajin",
+   "name": "锁屏时钟 · 三行锁屏时钟 · Lunajin",
+   "description": "紧凑的锁屏时钟：分别显示日期、时间及电量。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide 透明 电池 battery 电量 lockscreen 主题 theme 锁屏与通知 clock",
+   "version": "0.2-zh1",
+   "author": "Skylo · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.skylo.lunajin.js"
+  },
+  {
+   "id": "com.johndie.cleanlock",
+   "name": "净化锁屏 · CleanLock",
+   "description": "分别隐藏锁屏的手电筒与相机按钮、时间、日期或状态栏，每个都有独立开关。 关键词：去广告 广告 隐藏 hide lockscreen 锁屏与通知 状态栏 statusbar 相机 camera 手电筒 flashlight",
+   "version": "1.1.1-zh1",
+   "author": "Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.cleanlock.js"
+  },
+  {
+   "id": "io.github.justaiden9.drift",
+   "name": "动态壁纸 · ★最优 Drift",
+   "description": "★最优推荐 · ⚠️注意 · 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 电池 battery 电量 wallpaper 锁屏 lockscreen 锁屏与通知 视频 video",
+   "version": "1.0.8-zh1",
+   "author": "Aiden · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.justaiden9.drift.js"
+  },
+  {
+   "id": "com.anitime.lockscreen",
+   "name": "锁屏时钟 · ★最优 动漫时钟锁屏 · AniTime",
+   "description": "★最优推荐 · 在 iOS 27.0–27.2.x 锁屏上用 AniTime 动漫少女数字精灵覆盖原系统时间，保留日期。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：动画 animation lockscreen 锁屏与通知 clock",
+   "version": "1.0.10-zh1",
+   "author": "AniTime 1.0.3 (Havoc) · port for jinsb、urzex-cool · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.anitime.lockscreen.js"
+  },
+  {
+   "id": "hvrizxn.animeclock",
+   "name": "锁屏时钟 · 动漫锁屏时钟 · Anime Clock",
+   "description": "⚠️注意 · 锁屏动漫时钟，使用独立计时器每秒更新。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide lockscreen 锁屏与通知",
+   "version": "4.3.0-zh1",
+   "author": "rAze-ux · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/hvrizxn.animeclock.js"
+  },
+  {
+   "id": "com.lober26.anitime",
+   "name": "锁屏时钟 · 动画锁屏时钟 · AniTime",
+   "description": "通过动画字符显示锁屏的时、分、秒。可调大小、位置及动画速度，需保持 jinsb 后台运行才能更新时间。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：animation lockscreen 锁屏与通知 clock",
+   "version": "0.1.3-zh1",
+   "author": "Lober26 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lober26.anitime.js"
+  },
+  {
+   "id": "com.jbjfnb666.dualclock",
+   "name": "锁屏时钟 · 双时区时钟 · DualClock (script port)",
+   "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：锁屏 lockscreen 锁屏与通知",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.dualclock.js"
+  },
+  {
+   "id": "cn.nodim.jinsb",
+   "name": "取消锁屏压暗",
+   "description": "去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。 关键词：隐藏 hide 壁纸 wallpaper lockscreen 锁屏与通知 通知 notification",
+   "version": "1.4",
+   "author": "alexis",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/cn.nodim.jinsb.js"
+  },
+  {
+   "id": "com.tr3tol.flexclock.jinsb",
+   "name": "锁屏时钟 · 图片数字时钟 · FlexClock for jinsb",
+   "description": "⚠️实验性 · 用动态图片数字替换锁屏时钟，支持自定义 PNG 素材包，实验性移植，面向 iOS 27.0.1。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide 动画 animation 电池 battery 电量 锁屏 lockscreen 实验 锁屏与通知",
+   "version": "0.1.0-zh1",
+   "author": "tr3tol、Nnnnnnn274 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.tr3tol.flexclock.jinsb.js"
+  },
+  {
+   "id": "com.jbjfnb666.glow",
+   "name": "锁屏时钟 · 时钟光晕 · Glow (script port)",
+   "description": "为锁屏时钟添加柔和的彩色光晕。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：动画 animation 锁屏 lockscreen 主题 theme 锁屏与通知 clock",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.glow.js"
+  },
+  {
+   "id": "com.ginsu.analog",
+   "name": "锁屏时钟 · 模拟时钟锁屏 · Analog",
+   "description": "在锁屏上用模拟表盘时钟替代数字时钟。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide 透明 壁纸 wallpaper lockscreen 主题 theme 锁屏与通知 clock",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.ginsu.analog.js"
+  },
+  {
+   "id": "com.houdini27.velvet",
+   "name": "通知样式 · 液态玻璃通知 · Velvet",
+   "description": "⚠️实验性 · 实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。（同类「通知样式」5 选 1，勿同时启用） 关键词：透明 图标 icon 实验 锁屏与通知 notification",
+   "version": "0.1-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.velvet.js"
+  },
+  {
+   "id": "com.johndie.nocameraswipe",
+   "name": "禁锁屏左滑相机 · No Camera Swipe",
+   "description": "锁屏左滑不再打开相机，相机按钮仍可正常使用。 关键词：lockscreen 锁屏与通知",
+   "version": "1.0.0-zh1",
+   "author": "Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.nocameraswipe.js"
+  },
+  {
+   "id": "com.butterflycrusader.videowallpaper",
+   "name": "动态壁纸 · 视频壁纸 · Video Wallpaper",
+   "description": "将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：文件夹 folder 图标 icon 锁屏 lockscreen 锁屏与通知",
+   "version": "1.4-zh1",
+   "author": "butterflycrusader · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.butterflycrusader.videowallpaper.js"
+  },
+  {
+   "id": "com.amania.videowallpaper",
+   "name": "动态壁纸 · 视频壁纸 · VideoWallpaper",
+   "description": "⚠️注意 · 锁屏和主屏幕背后循环播放网络地址的视频；在 App 内、息屏显示和熄屏时暂停。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：锁屏 lockscreen 锁屏与通知",
+   "version": "1.0-zh1",
+   "author": "amania · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.amania.videowallpaper.js"
+  },
+  {
+   "id": "io.github.justaiden9.bloom",
+   "name": "通知光晕花开 · Bloom",
+   "description": "每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。 关键词：透明 动画 animation 锁屏 lockscreen 主题 theme 锁屏与通知 notification",
+   "version": "2.1.2-zh1",
+   "author": "Aiden · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.justaiden9.bloom.js"
+  },
+  {
+   "id": "com.houdini27.noticenter",
+   "name": "通知样式 · 通知卡片美化 · NotiCenter",
+   "description": "⚠️实验性 · 自定义通知卡片不透明度与圆角。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 锁屏与通知 notification",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.noticenter.js"
+  },
+  {
+   "id": "com.houdini27.notifyx",
+   "name": "通知样式 · 通知横幅美化 · NotifyX",
+   "description": "⚠️实验性 · 调节通知横幅圆角与半透明度。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 锁屏与通知 notification",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.notifyx.js"
+  },
+  {
+   "id": "com.jbjfnb666.exacttime",
+   "name": "通知精确时间 · ExactTime (script port)",
+   "description": "通知标题显示精确到达时间，而非相对时间。 关键词：锁屏与通知 notification",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.exacttime.js"
+  },
+  {
+   "id": "com.jbjfnb666.velvet2",
+   "name": "通知样式 · ★最优 通知美化 · Velvet 2 (script port)",
+   "description": "★最优推荐 · 美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 主题 theme 锁屏与通知 notification",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 (script port of the Velvet 2 lite native tweak) · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.velvet2.js"
+  },
+  {
+   "id": "com.belubruh123.velvet3.jinsb",
+   "name": "通知样式 · 通知美化 · Velvet 3 for jinsb",
+   "description": "⚠️实验性 · 自定义通知的颜色、圆角、边框、发光与强调条纹，是适配 iOS 27.0.1 的实验性移植。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 主题 theme 实验 锁屏与通知 notification",
+   "version": "0.1.1-zh1",
+   "author": "NoisyFlake, belubruh123、Nnnnnnn274 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.belubruh123.velvet3.jinsb.js"
+  },
+  {
+   "id": "dev.0ruka.edgy",
+   "name": "通知边缘流光 · Edgy",
+   "description": "收到通知横幅或锁屏通知时，沿屏幕圆角边缘跑出该 App 图标主题色的流光特效（致敬 3Edgy5Me）。 关键词：动画 animation 图标 icon 锁屏 lockscreen 主题 theme 锁屏与通知 notification",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/dev.0ruka.edgy.js"
+  },
+  {
+   "id": "com.jbjfnb666.events",
+   "name": "锁屏时钟 · 锁屏今日胶囊 · Events (script port)",
+   "description": "在锁屏日期下方显示今日信息胶囊。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：lockscreen 锁屏与通知 时钟 clock",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.events.js"
+  },
+  {
+   "id": "com.houdini27.depthx",
+   "name": "动态壁纸 · 锁屏壁纸景深 · DepthX",
+   "description": "⚠️实验性 · 实验性锁屏壁纸视图样式，类可用性随 iOS 27 版本而异。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：透明 wallpaper lockscreen 实验 锁屏与通知 视频 video",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.depthx.js"
+  },
+  {
+   "id": "com.houdini27.squarelock",
+   "name": "锁屏方角 · SquareLock",
+   "description": "⚠️实验性 · 去除锁屏呈现/消失动画时锁屏面板的圆角。 关键词：动画 animation lockscreen 锁屏与通知",
+   "version": "0.2-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.squarelock.js"
+  },
+  {
+   "id": "com.jbjfnb666.legibilly",
+   "name": "锁屏时钟 · 锁屏日期变色 · LegiBilly14 (script port)",
+   "description": "自定义锁屏日期标签的颜色。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：lockscreen 主题 theme 锁屏与通知 时钟 clock",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.legibilly.js"
+  },
+  {
+   "id": "io.github.mattisklein.dawn.display",
+   "name": "锁屏时钟 · Dawn",
+   "description": "在「样式」中选用 Dawn 设计，或自行定制时钟、日期与电量，可选通知时间。适用于竖屏 iPhone。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：透明 电池 battery 电量 lockscreen 主题 theme 锁屏与通知 通知 notification clock",
+   "version": "0.2.3-zh1",
+   "author": "mattisklein · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.mattisklein.dawn.display.js"
+  },
+  {
+   "id": "com.ginsu.dodo",
+   "name": "锁屏时钟 · 下移 · Dodo",
+   "description": "将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon lockscreen 锁屏与通知 通知 notification clock",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.ginsu.dodo.js"
+  },
+  {
+   "id": "com.mrp0tat00.timemover",
+   "name": "锁屏时钟 · 位置 · TimeMover",
+   "description": "自由移动、缩放并调整锁屏时钟。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：透明 lockscreen 锁屏与通知 clock",
+   "version": "1.0-zh1",
+   "author": "Mr-P0tat00 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mrp0tat00.timemover.js"
+  },
+  {
+   "id": "local.clockline.time",
+   "name": "锁屏时钟 · 字体 · Clockline",
+   "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide 壁纸 wallpaper lockscreen 主题 theme 锁屏与通知 font",
+   "version": "0.3.2-zh1",
+   "author": "skoobertsigma · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/local.clockline.time.js"
+  },
+  {
+   "id": "com.houdini27.lockscreenx",
+   "name": "锁屏时钟 · 调节 · LockScreenX",
+   "description": "⚠️实验性 · 自定义锁屏时钟与日期视图：缩放时钟、隐藏日期/时间。（同类「锁屏时钟」17 选 1，勿同时启用） 关键词：隐藏 hide 锁屏与通知 clock",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.lockscreenx.js"
+  },
+  {
+   "id": "com.34306.lockhtml",
+   "name": "动态壁纸 · 锁屏网页 · LockHTML Reborn",
+   "description": "⚠️注意 · 锁屏背后显示实时网页或动画 HTML：可用内置动画，或指向任意 URL（自托管页面、着色器、CodePen）。位于壁纸之上、时钟与通知之下。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 壁纸 wallpaper lockscreen 锁屏与通知 通知 notification 视频 video 时钟 clock",
+   "version": "1.3-zh1",
+   "author": "jxyytf · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.34306.lockhtml.js"
+  },
+  {
+   "id": "com.34306.videolockscreen",
+   "name": "动态壁纸 · 锁屏视频 · VideoLockscreen",
+   "description": "锁屏背后循环播放视频。把片段以 lockscreen.mov 或 lockscreen.mp4 存入「文件」中的 jinsb 文件夹。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：文件夹 folder 剪贴板 锁屏与通知 壁纸 wallpaper",
+   "version": "1.8-zh1",
+   "author": "jxyytf · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.34306.videolockscreen.js"
+  },
+  {
+   "id": "com.cyanide.locktimeout",
+   "name": "锁屏超时延长 · Lock Screen Timeout",
+   "description": "延长锁屏闲置时间，屏幕更晚变暗或熄灭；需注销（respring）生效。 关键词：lockscreen 锁屏与通知",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.locktimeout.js"
+  },
+  {
+   "id": "com.mrp0tat00.latchkey",
+   "name": "锁屏锁图标调节 · LatchKey",
+   "description": "自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。 关键词：隐藏 hide icon lockscreen 主题 theme 锁屏与通知 运营商 carrier",
+   "version": "1.0-zh1",
+   "author": "Mr-P0tat00 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mrp0tat00.latchkey.js"
+  },
+  {
+   "id": "com.ginsu.acies",
+   "name": "锁屏音乐卡片 · Acies",
+   "description": "全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。 关键词：隐藏 hide lockscreen 锁屏与通知 music",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.ginsu.acies.js"
+  },
+  {
+   "id": "com.cyanide.fastwake",
+   "name": "零延迟唤醒 · Zero Wake & Backlight Fade",
+   "description": "去掉背光淡入淡出，加速亮屏/熄屏的唤醒动画。 关键词：动画 animation 锁屏 锁屏与通知",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.fastwake.js"
+  },
+  {
+   "id": "com.johndie.faceskip",
+   "name": "面容直达 · FaceSkip",
+   "description": "Face ID 解锁后无需上滑直接进入，还可加快解锁动画。 关键词：动画 animation 锁屏 lockscreen 锁屏与通知",
+   "version": "1.0.0-zh1",
+   "author": "Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.faceskip.js"
+  },
+  {
+   "id": "com.jbjfnb666.autounlockx",
+   "name": "面容自动解锁 · AutoUnlockX (script port)",
+   "description": "锁屏时 Face ID 识别成功后自动解锁进入主屏幕。 关键词：锁屏 lockscreen 锁屏与通知",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.autounlockx.js"
+  },
+  {
+   "id": "com.adnan120hz.notificationfrosted",
+   "name": "通知毛玻璃 · Notification Frosted Blur",
+   "description": "关闭 Solarium 后，锁屏通知恢复毛玻璃模糊效果。⚠️注意：启用前请先注销主屏幕再注入；与其他同类插件同时启用前请先移除本插件。 关键词：锁屏 lockscreen 通知 notification 毛玻璃 模糊 blur",
+   "version": "1.0.2-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.notificationfrosted.js"
+  },
+  {
+   "id": "dev.0ruka.crt",
+   "name": "解锁转场特效 · CRT",
+   "description": "解锁屏幕时播放老电视开机般的 CRT、虹膜、布幕、百叶窗或噪声转场特效（致敬 TVLock）。所有动画皆交由系统渲染，不残留画面且触控完全穿透。 关键词：解锁 动画 转场 CRT 锁屏与通知",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/dev.0ruka.crt.js"
+  },
+  {
+   "id": "dev.0ruka.waves",
+   "name": "锁屏音乐波浪 · Waves",
+   "description": "致敬 Mitsuha：播放音乐时在锁屏底部显示按专辑封面配色的半透明波浪。按播放状态摆动，不会分析声音。 关键词：音乐 波浪 Mitsuha 锁屏与通知",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/dev.0ruka.waves.js"
+  },
+  {
+   "id": "com.cla33ic.locklyrics",
+   "name": "锁屏歌词 · LockLyrics",
+   "description": "⚠️实验性 · Beta：在锁屏上逐行同步显示当前歌曲歌词。0.9.2 已在 iPhone 16 / iOS 27.2.1 + Spotify 上验证可用，0.9.3 发布前未经真机测试。可选从 lrclib.net 联网获取歌词（默认关）。 关键词：歌词 lyrics 锁屏 lockscreen 音乐 music",
+   "version": "0.9.3-zh1",
+   "author": "cla33ic · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cla33ic.locklyrics.js"
+  },
+  {
+   "id": "com.mingzi.jinsb.notify-autoallow",
+   "name": "通知自动允许",
+   "description": "让 SpringBoard 把未决定/被拒绝的通知授权状态视为已允许，避免首次请求时的授权弹窗并正常显示横幅。移植自 NotificationAutoAllow-roothide 与 AllowNotification 的状态拦截部分。 关键词：通知 授权 自动允许",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mingzi.jinsb.notify-autoallow.js"
+  },
+  {
+   "id": "io.github.justaiden9.snowfall",
+   "name": "锁屏飘雪 · Snowfall",
+   "description": "锁屏与主屏幕分层飘雪，雪会在程序坞与 App 图标上积起来，还有陀螺仪重力与摇一摇旋雪。可调雪花形状、颜色、密度、速度、风向与大小。与桌面飘雪类插件勿同时启用。 关键词：雪 snow 飘雪 锁屏 lockscreen 主屏幕 动画",
+   "version": "1.2.0-zh1",
+   "author": "Aiden · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.justaiden9.snowfall.js"
+  },
+  {
+   "id": "com.cyanide.dockiconcount",
+   "name": "Dock图标数量 · Dock Icon Count",
+   "description": "设置 Dock 中最多可放的图标数量（竖屏和横屏）。 关键词：图标与布局 主屏幕",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.dockiconcount.js"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.animatedsfsymbol",
+   "name": "SF符号动画 · AnimatedSFSymbol",
+   "description": "为主屏幕 SF Symbols 添加弹跳效果，未经真机验证。 关键词：animation 图标与布局 主屏幕",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.jangcuber.jinsb.animatedsfsymbol.js"
+  },
+  {
+   "id": "com.houdini27.gridmaster",
+   "name": "主屏幕图标缩放 · GridMaster",
+   "description": "⚠️实验性 · 缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。 关键词：icon 图标与布局",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.gridmaster.js"
+  },
+  {
+   "id": "com.cyanide.homelayout",
+   "name": "主屏幕布局扩展 · Home Layout Extras",
+   "description": "缩放主屏幕与 Dock 图标，并增加纵向间距（使用 SpringBoard 布局配置）。 关键词：图标 icon Dock 图标与布局",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.homelayout.js"
+  },
+  {
+   "id": "aoiw.snowfall",
+   "name": "桌面飘雪 · ★最优 主屏幕飘雪 · Snowfall",
+   "description": "★最优推荐 · 主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用） 关键词：隐藏 hide 壁纸",
+   "version": "1.1-zh1",
+   "author": "Aoiw · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/aoiw.snowfall.js"
+  },
+  {
+   "id": "com.m3trika.roundicons",
+   "name": "图标形状 · 全圆形图标 · Round Icons",
+   "description": "让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder Dock 图标与布局 主屏幕",
+   "version": "1.7.0-zh1",
+   "author": "m3trika · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.m3trika.roundicons.js"
+  },
+  {
+   "id": "io.github.jangcuber.jinsb.panoramapages",
+   "name": "动态壁纸 · 全景壁纸翻页 · PanoramaPages",
+   "description": "主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：隐藏 hide wallpaper 主屏幕 视频 video",
+   "version": "0.1.0-zh2",
+   "author": "jangcuber · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/io.github.jangcuber.jinsb.panoramapages.js"
+  },
+  {
+   "id": "com.hann.cask.springboard",
+   "name": "列表动画（SpringBoard 主屏幕 · Cask",
+   "description": "为 SpringBoard 主屏幕 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用） 关键词：animation 图标与布局",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.hann.cask.springboard.js"
+  },
+  {
+   "id": "com.hann.noglassborder",
+   "name": "去液态玻璃黑边 · NoGlassBorder",
+   "description": "在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。 关键词：隐藏 hide 透明 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Hann · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.hann.noglassborder.js"
+  },
+  {
+   "id": "com.cyanide.disableiconflyin",
+   "name": "取消图标飞入动画 · Disable Icon Fly-In",
+   "description": "解锁后跳过主屏幕图标的飞入弹性动画。 关键词：animation 图标与布局 主屏幕",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.disableiconflyin.js"
+  },
+  {
+   "id": "com.johnherry.snowboard",
+   "name": "图标主题引擎 · SnowBoard",
+   "description": "SnowBoard 图标主题引擎：读取 SnowBoard/Anemone/WinterBoard 主题（IconBundles/<包标识>.png），把主题图标覆盖到主屏幕应用上。需自备主题文件。 关键词：icon theme 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Spark、Dennis D. Bednarz、John Herry · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johnherry.snowboard.js"
+  },
+  {
+   "id": "com.cyanide.homelabels",
+   "name": "图标名称 · 显隐 · Home Labels",
+   "description": "分别控制主屏幕、文件夹和 Dock 里应用名称的显示或隐藏。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：隐藏 hide 文件夹 folder icon Dock 图标与布局 主屏幕",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.homelabels.js"
+  },
+  {
+   "id": "com.34306.labelfade",
+   "name": "图标名称 · ★最优 淡化 · LabelFade",
+   "description": "★最优推荐 · 淡化或隐藏主屏幕图标下方的名称。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 icon 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "34306 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.34306.labelfade.js"
+  },
+  {
+   "id": "com.houdini27.iconify",
+   "name": "图标形状 · 图标圆角缩放 · Iconify",
+   "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.iconify.js"
+  },
+  {
+   "id": "com.port.iconround",
+   "name": "图标形状 · 图标圆角自定义 · IconRound",
+   "description": "自定义主屏幕图标圆角半径，0 为直角方形。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：图标与布局 主屏幕",
+   "version": "1.2-zh1",
+   "author": "port · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.port.iconround.js"
+  },
+  {
+   "id": "com.houdini27.ghosticons",
+   "name": "图标幽灵化 · GhostIcons",
+   "description": "⚠️实验性 · 隐藏图标标签，调节图标不透明度与阴影。 关键词：隐藏 hide 透明 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.ghosticons.js"
+  },
+  {
+   "id": "com.johndie.bounceit",
+   "name": "图标弹跳 · Bounce It!",
+   "description": "打开和关闭应用时图标会弹跳，弹跳程度可调。原作 Jake James。 关键词：icon 图标与布局 主屏幕",
+   "version": "1.0.1-zh1",
+   "author": "Jake James、Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.bounceit.js"
+  },
+  {
+   "id": "com.johndie.iconshapes",
+   "name": "图标形状 · ★最优 Icon Shapes",
+   "description": "★最优推荐 · 把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder 图标与布局 主屏幕",
+   "version": "1.0.3-zh1",
+   "author": "Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.iconshapes.js"
+  },
+  {
+   "id": "com.houdini27.iconshapes",
+   "name": "图标形状 · IconShapes",
+   "description": "⚠️实验性 · 改变主屏幕应用与文件夹图标的圆角形状。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.iconshapes.js"
+  },
+  {
+   "id": "com.darksword.motion",
+   "name": "图标律动 · Motion",
+   "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。 关键词：透明 动画 animation icon 图标与布局 主屏幕",
+   "version": "1.0.1-zh1",
+   "author": "Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.darksword.motion.js"
+  },
+  {
+   "id": "aoiw.labelalpha",
+   "name": "图标名称 · 图标标签透明度 · LabelAlpha",
+   "description": "滑杆调节应用图标标签透明度。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：icon 图标与布局 主屏幕",
+   "version": "1.1-zh1",
+   "author": "Aoiw · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/aoiw.labelalpha.js"
+  },
+  {
+   "id": "com.example.roundicons",
+   "name": "图标形状 · 圆形图标 · RoundIcons",
+   "description": "把主屏幕上的 App 图标变成圆形。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：图标与布局 主屏幕",
+   "version": "1.1-zh1",
+   "author": "Tirzuu · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.example.roundicons.js"
+  },
+  {
+   "id": "com.johndie.dotbadges",
+   "name": "圆点角标 · dotto+",
+   "description": "用圆点代替角标数字，颜色可随每个应用图标匹配。原作 ConorTheDev 与 Mirac。 关键词：隐藏 hide badge 红点 图标 icon 主题 theme 主屏幕",
+   "version": "1.2.0-zh1",
+   "author": "Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.dotbadges.js"
+  },
+  {
+   "id": "com.jbjfnb666.exsto15",
+   "name": "文件夹样式 · 大文件夹 · Exsto15 (script port)",
+   "description": "更宽敞的圆角文件夹，容纳 5×4 个应用图标。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：folder 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.exsto15.js"
+  },
+  {
+   "id": "com.jbjfnb666.boldersreborn",
+   "name": "文件夹样式 · 大文件夹重生 · BoldersReborn (script port)",
+   "description": "更大无边框文件夹：隐藏背景、零圆角、更宽展开视图、可调行列槽位和大标题。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide folder 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.boldersreborn.js"
+  },
+  {
+   "id": "com.jbjfnb666.lower",
+   "name": "图标名称 · 小写标签 · Lower (script port)",
+   "description": "将主屏幕标签与按钮标题的文字显示为小写。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：图标与布局 主屏幕 图标 icon",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.lower.js"
+  },
+  {
+   "id": "fr.yv5b0.badges",
+   "name": "彩色角标 · ColorBadge",
+   "description": "每个通知角标按所属 App 的颜色显示，如 WhatsApp 绿色、Facebook 蓝色；也可全角标统一一种颜色。 关键词：红点 文件夹 folder 主题 theme 主屏幕 通知 notification",
+   "version": "1.4-zh1",
+   "author": "YV5B0 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/fr.yv5b0.badges.js"
+  },
+  {
+   "id": "com.houdini27.floatingclock",
+   "name": "悬浮时钟 · FloatingClock",
+   "description": "⚠️实验性 · 主屏幕悬浮时钟，可调大小、位置、秒针与 24 小时制。 关键词：锁屏 lockscreen 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.floatingclock.js"
+  },
+  {
+   "id": "com.jbjfnb666.folderplus",
+   "name": "文件夹样式 · ★最优 文件夹增强 · FolderPlus (script port)",
+   "description": "★最优推荐 · 文件夹图标多行显示（4 列），可选择隐藏文件夹标题。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.folderplus.js"
+  },
+  {
+   "id": "com.jbjfnb666.foldercontroller14",
+   "name": "文件夹样式 · 文件夹外观定制 · FolderController14 (script port)",
+   "description": "自定义文件夹圆角半径并可设置透明文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：透明 主屏幕",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.foldercontroller14.js"
+  },
+  {
+   "id": "com.houdini27.foldercustomizer",
+   "name": "文件夹样式 · 文件夹外观调节 · FolderCustomizer",
+   "description": "⚠️实验性 · 调节主屏幕文件夹不透明度与圆角。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：透明 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.foldercustomizer.js"
+  },
+  {
+   "id": "com.houdini27.folderflow",
+   "name": "文件夹样式 · 调节 · FolderFlow",
+   "description": "⚠️实验性 · 自定义文件夹面板形状、不透明度与图标网格缩放。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：透明 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.folderflow.js"
+  },
+  {
+   "id": "com.houdini27.boldersreborn",
+   "name": "文件夹样式 · 文件夹网格增强 · Bolders Reborn",
+   "description": "⚠️实验性 · Bolders 风格：调节文件夹行列数、图标缩放与标题位置。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：folder 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.boldersreborn.js"
+  },
+  {
+   "id": "be.kobe.clearfolders",
+   "name": "文件夹样式 · 文件夹透明 · ClearFolders",
+   "description": "分别隐藏文件夹背景，并调整主屏幕上关闭状态文件夹的大小。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 主屏幕",
+   "version": "0.2.1-zh1",
+   "author": "Kobe · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/be.kobe.clearfolders.js"
+  },
+  {
+   "id": "com.mrp0tat00.iconradius",
+   "name": "图标形状 · 桌面图标圆角 · IconRadius",
+   "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder 主题 theme 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Mr-P0tat00 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mrp0tat00.iconradius.js"
+  },
+  {
+   "id": "com.skylo.atrialite",
+   "name": "桌面布局增强精简版 · Atria Lite",
+   "description": "⚠️注意 · 低延迟桌面布局自定义：列数、行数、图标大小、边距、Dock、应用名称以及带天气的问候语。受 ren7995 的 Atria 启发。 关键词：隐藏 hide 动画 animation 图标 icon Dock 图标与布局 主屏幕 天气 weather",
+   "version": "0.4-zh1",
+   "author": "Skylo · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.skylo.atrialite.js"
+  },
+  {
+   "id": "com.skylo.gridsize",
+   "name": "桌面网格大小 · GridSize",
+   "description": "设置主屏幕图标的列数、行数及大小。 关键词：图标 icon 图标与布局 主屏幕",
+   "version": "0.3-zh1",
+   "author": "Skylo · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.skylo.gridsize.js"
+  },
+  {
+   "id": "com.snowtweak.jinsb.snow",
+   "name": "桌面飘雪 · SnowTweak",
+   "description": "⚠️实验性 · 实验性 SpringBoard 飘雪效果，仅主屏幕，Alpha.11 修正了向右漂移的发射角度。（同类「飘雪」3 选 1，勿同时启用） 关键词：隐藏 hide 透明 实验 壁纸 主屏幕",
+   "version": "0.1.0-alpha.11-zh1",
+   "author": "SnowTweak Reborn · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.snowtweak.jinsb.snow.js"
+  },
+  {
+   "id": "com.skylo.nowplaying",
+   "name": "正在播放 · Now Playing",
+   "description": "在桌面第一页底部显示正在播放的歌曲封面、标题、艺人、时间及控制按钮；没有播放内容时隐藏。 关键词：隐藏 hide 动画 animation 图标 icon Dock 图标与布局 主屏幕",
+   "version": "0.3-zh1",
+   "author": "Skylo · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.skylo.nowplaying.js"
+  },
+  {
+   "id": "com.nightvibes33.notodayview",
+   "name": "禁用今日视图 📅",
+   "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。 关键词：隐藏 hide 锁屏 lockscreen 图标与布局 主屏幕 键盘 keyboard",
+   "version": "1.0.5-zh1",
+   "author": "ZYN · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.nightvibes33.notodayview.js"
+  },
+  {
+   "id": "com.houdini27.classicfolders2",
+   "name": "文件夹样式 · 经典文件夹 · ClassicFolders 2",
+   "description": "⚠️实验性 · iOS 6 风格文件夹面板样式与紧凑布局。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.classicfolders2.js"
+  },
+  {
+   "id": "com.jbjfnb666.classicfolders3",
+   "name": "文件夹样式 · 经典文件夹 · ClassicFolders 3 (script port)",
+   "description": "在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.classicfolders3.js"
+  },
+  {
+   "id": "com.jbjfnb666.tingelite",
+   "name": "角标变色 · TingeLite (script port)",
+   "description": "为主屏幕通知角标上色。 关键词：badge 红点 主题 theme 主屏幕 通知 notification",
+   "version": "1.0-zh1",
+   "author": "jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jbjfnb666.tingelite.js"
+  },
+  {
+   "id": "com.houdini27.applibraryplus",
+   "name": "应用资源库 · 资源库增强 · AppLibraryPlus App",
+   "description": "⚠️实验性 · 调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。（同类「App 资源库」4 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.applibraryplus.js"
+  },
+  {
+   "id": "com.adnan120hz.applibraryfrosted",
+   "name": "应用资源库 · 资源库毛玻璃 · App Library Frosted Blur",
+   "description": "关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。（同类「App 资源库」4 选 1，勿同时启用） 关键词：透明 图标 icon 图标与布局 主屏幕 applibrary",
+   "version": "1.0.7-zh1",
+   "author": "Adnan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.adnan120hz.applibraryfrosted.js"
+  },
+  {
+   "id": "springboardaccents.badgetint",
+   "name": "通知角标改色 · Badge Tint",
+   "description": "更改主屏幕应用通知角标的背景颜色。 关键词：红点 主题 theme 主屏幕 notification",
+   "version": "0.2.1-zh1",
+   "author": "xnucade · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/springboardaccents.badgetint.js"
+  },
+  {
+   "id": "com.afnas.badgehider",
+   "name": "隐藏角标 · ★最优 隐藏/玻璃角标 · GlassBadge",
+   "description": "★最优推荐 · 隐藏主屏幕图标角标，或改成带数字的玻璃/紫色/蓝色/黑色角标样式。（同类「隐藏角标」4 选 1，勿同时启用） 关键词：红点 图标 icon 主屏幕",
+   "version": "1.8-zh1",
+   "author": "Afnas · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.afnas.badgehider.js"
+  },
+  {
+   "id": "com.cyanide.disableapplibrary",
+   "name": "应用资源库 · 隐藏App资源库 · Disable App Library",
+   "description": "移除主屏幕末尾的 App 资源库页面及其页面圆点。（同类「App 资源库」4 选 1，勿同时启用） 关键词：hide 图标与布局 主屏幕 applibrary",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.disableapplibrary.js"
+  },
+  {
+   "id": "com.houdini27.cleanlabels",
+   "name": "图标名称 · 隐藏图标名称 · CleanLabels",
+   "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标下方的应用名称，保留图标与角标。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：hide 角标 badge 红点 icon Dock 图标与布局 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.cleanlabels.js"
+  },
+  {
+   "id": "com.yan.hidewidgetlabels",
+   "name": "隐藏小组件名称（HideWidgetLabels）",
+   "description": "⚠️注意 · 只去掉主屏幕小组件底部的名称，不影响控制中心和 App 图标。无设置，启用就生效，关闭即恢复。 关键词：图标 icon 主屏幕 控制中心 cc",
+   "version": "1.0.4-zh1",
+   "author": "Yan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.yan.hidewidgetlabels.js"
+  },
+  {
+   "id": "com.cyanide.hidenewappdots",
+   "name": "隐藏新应用蓝点 · Hide New App Dots",
+   "description": "⚠️注意 · 隐藏新安装或刚更新应用旁边的蓝色圆点。 关键词：清理 角标 主屏幕",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.hidenewappdots.js"
+  },
+  {
+   "id": "com.houdini27.nonewdots",
+   "name": "隐藏新应用蓝点 · NoNewAppDots",
+   "description": "⚠️实验性 · 隐藏应用名称旁「新安装/最近更新」的蓝色圆点。 关键词：hide 角标 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.nonewdots.js"
+  },
+  {
+   "id": "com.yan.hidenewappdots",
+   "name": "隐藏新应用蓝点（HideNewAppDots）",
+   "description": "⚠️注意 · 隐藏新 App 圆点：移除 iOS 在新安装和最近更新的 App 名称旁显示的蓝点，并在下次注销之前阻止新的蓝点出现。适配 iOS 27.0.1。 关键词：角标 主屏幕",
+   "version": "1.0.0-zh1",
+   "author": "Yan · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.yan.hidenewappdots.js"
+  },
+  {
+   "id": "com.houdini27.nobadges",
+   "name": "隐藏角标 · NoBadges",
+   "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标上的红色通知角标。（同类「隐藏角标」4 选 1，勿同时启用） 关键词：hide 红点 图标 icon Dock 主屏幕 通知 notification",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.houdini27.nobadges.js"
+  },
+  {
+   "id": "com.mingzi.nobadges",
+   "name": "隐藏角标 · NoBadges",
+   "description": "隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。（同类「隐藏角标」4 选 1，勿同时启用） 关键词：hide 红点 文件夹 folder 图标 icon Dock 主屏幕 通知 notification",
+   "version": "1.0-zh1",
+   "author": "mingzi、mingzi88066 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mingzi.nobadges.js"
+  },
+  {
+   "id": "com.shef.nobadges",
+   "name": "隐藏角标 · NoBadges",
+   "description": "⚠️实验性 · 隐藏主屏幕图标上的红色数字角标。（同类「隐藏角标」4 选 1，勿同时启用） 关键词：hide 透明 红点 图标 icon 主屏幕",
+   "version": "1.0-zh1",
+   "author": "Shef · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.shef.nobadges.js"
+  },
+  {
+   "id": "com.johndie.noapplibrary",
+   "name": "应用资源库 · ★最优 隐藏资源库 · No App Library",
+   "description": "★最优推荐 · 主屏幕最后一页之后不再出现 App 资源库。（同类「App 资源库」4 选 1，勿同时启用） 关键词：hide 图标与布局 主屏幕 applibrary",
+   "version": "1.0.0-zh1",
+   "author": "Jond_ie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.johndie.noapplibrary.js"
+  },
+  {
+   "id": "com.cyanide.hidepagedots",
+   "name": "隐藏页面圆点 · Hide Page Dots",
+   "description": "遮住主屏幕页面圆点，同时保留搜索按钮和页面条快速滑动。 关键词：手势 gesture 角标 主屏幕",
+   "version": "1.0.0-zh1",
+   "author": "Cyanide · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.cyanide.hidepagedots.js"
+  },
+  {
+   "id": "com.34306.nopagedots",
+   "name": "隐藏页面圆点 · NoPageDots",
+   "description": "隐藏主屏幕底部的页面指示圆点。 关键词：hide 角标 主屏幕",
+   "version": "1.0-zh1",
+   "author": "34306 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.34306.nopagedots.js"
+  },
+  {
+   "id": "com.34306.snow",
+   "name": "动态壁纸 · 飘雪壁纸 · Snow",
+   "description": "在主屏幕图标后方的壁纸上飘落雪花。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon wallpaper 主屏幕 视频 video",
+   "version": "1.0-zh1",
+   "author": "34306 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.34306.snow.js"
+  },
+  {
+   "id": "com.jzmxl.badgewords",
+   "name": "角标文字化 · BadgeWords",
+   "description": "把红色数字角标换成文字：图标下方名称变成「3 封邮件」这类说法，可按 App 自定义量词。 关键词：红点 主屏幕 图标 icon",
+   "version": "1.0-zh1",
+   "author": "jzmxl · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.jzmxl.badgewords.js"
+  },
+  {
+   "id": "dev.0ruka.livewall",
+   "name": "动态壁纸 · Livewall",
+   "description": "在主屏幕图标后方显示流畅的动态壁纸，完全由 Core Animation 绘制，支持极光、星空、黑客帝国与熔岩灯四种风格。（与同类动态壁纸勿同时启用） 关键词：动态壁纸 壁纸 wallpaper 主屏幕",
+   "version": "0.1.0-zh1",
+   "author": "Jamie · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/dev.0ruka.livewall.js"
+  },
+  {
+   "id": "com.mingzi.jinsb.atria-home",
+   "name": "Atria 主屏幕精简",
+   "description": "Atria 主屏幕定制的 jinsb 精简版：隐藏页点、隐藏图标标签、隐藏文件夹图标背景、图标缩放。移植自 Atria-iOS17-CN 的核心视图 hook。 关键词：隐藏页点 标签 文件夹 角标 Dock",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mingzi.jinsb.atria-home.js"
+  },
+  {
+   "id": "com.mingzi.jinsb.foldergrid",
+   "name": "文件夹图标网格",
+   "description": "把主屏幕文件夹图标里的小图标网格改为 N×N，并可调节小图标尺寸、间距与展开文件夹大小。移植自 FolderGrid。 关键词：文件夹 网格 图标",
+   "version": "1.0",
+   "author": "mingzi88066",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mingzi.jinsb.foldergrid.js"
+  },
+  {
+   "id": "com.port.atriadock",
+   "name": "程序坞布局 · Atria 程序坞设置 · Atria Dock (no editor)",
+   "description": "在此设置 Atria 程序坞的列数、图标大小、间距与边距，替代其易崩溃的编辑器。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：图标 icon 程序坞与多任务",
+   "version": "1.2-zh1",
+   "author": "port · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.port.atriadock.js"
+  },
+  {
+   "id": "com.alaaya.dockmotion",
+   "name": "Dock 动画 · DockMotion",
+   "description": "让 Dock 上下浮动、轻微缩放或摆动。仅在 Dock 图层应用动画，不保存状态，注销后恢复。 关键词：animation 程序坞 程序坞与多任务",
+   "version": "1.0-zh1",
+   "author": "Alaaaya · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.alaaya.dockmotion.js"
+  },
+  {
+   "id": "com.port.dockcols",
+   "name": "程序坞布局 · Dock 定制 · Dock",
+   "description": "全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 程序坞 程序坞与多任务",
+   "version": "1.2-zh1",
+   "author": "port, glass part based on ClearDock by 34306 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.port.dockcols.js"
+  },
+  {
+   "id": "com.lober26.dockplus",
+   "name": "程序坞布局 · Dock 扩容 · DockPlus",
+   "description": "⚠️实验性 · 在标准 iOS Dock 中选择 4–8 个图标位。SpringBoard 自动安排间距；测试版最新修复尚需真机验证。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：图标 icon 实验 程序坞 程序坞与多任务",
+   "version": "0.1.1-zh1",
+   "author": "Lober26 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.lober26.dockplus.js"
+  },
+  {
+   "id": "com.ginsu.docksearch",
+   "name": "Dock 搜索栏 · DockSearch",
+   "description": "在 Dock 加入搜索栏，点按输入关键词或网址后回车即可搜索或打开，移植自 Ginsu 的 DockSearch。 关键词：图标 icon 程序坞 程序坞与多任务",
+   "version": "1.0-zh1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.ginsu.docksearch.js"
+  },
+  {
+   "id": "com.mingzi.dockfade",
+   "name": "程序坞背景 · Dock 背景淡化 · DockFade",
+   "description": "调节 Dock 背景强度，0 为完全透明、100 为保持原样。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：隐藏 hide 透明 程序坞 程序坞与多任务",
+   "version": "1.0-zh1",
+   "author": "mingzi、mingzi88066 · 007over汉化",
+   "symbol": "puzzlepiece.extension",
+   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide-007/com.mingzi.dockfade.js"
+  }
+ ]
+}
