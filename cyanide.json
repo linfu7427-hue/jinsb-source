@@ -1,61 +1,70 @@
 
 {
- "repoName": "阿杰的源（Cyanide版）",
- "author": "linfu7427-hue",
- "tweaks": [
-  {
-   "id": "com.ajie.global120hz",
-   "name": "Global120Hz",
-   "description": "Cyanide已内置Force120全局,本插件仅检测记录;无hook改不了帧率请求",
-   "version": "1.1",
-   "author": "Muse",
-   "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.global120hz-1.1.js"
-  },
-  {
-   "id": "com.ajie.nopaste",
-   "name": "去粘贴横幅 NoPaste",
-   "description": "Cyanide轮询近似版未真机验证;横幅在druid进程大概率拦不到",
-   "version": "1.2.0",
-   "author": "Muse 为阿杰制作",
-   "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nopaste-1.2.0.js"
-  },
-  {
-   "id": "com.ajie.islandexit",
-   "name": "退出收进灵动岛 · IslandExit",
-   "description": "1.0.8 原生灵动岛转场版：让系统判定每个 App 都是灵动岛转场目标，退出/打开走系统自带 aperture 网格形变收进岛。未真机验证。看日志 IslandExit: apertureTarget / apertureModifier 两行判断是否生效。",
-   "version": "1.0.8",
-   "author": "Muse 为阿杰制作",
-   "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit-1.0.8.js"
-  },
-  {
-   "id": "local.duobar.capsule.dualsim",
-   "name": "双卡胶囊·原色版 · DuoBar",
-   "description": "Cyanide无结构体/hook,做不到,占位无效果,请用jinsb版",
-   "version": "1.3.0",
-   "author": "Lober26 · 007over汉化 · 原色改",
-   "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/local.duobar.capsule.dualsim-1.3.0.js"
-  },
-  {
-   "id": "io.github.mattisklein.seconds.bar",
-   "name": "状态栏秒数 · Seconds 常显版",
-   "description": "Cyanide轮询近似版未真机验证",
-   "version": "0.3.0",
-   "author": "mattisklein · 007over汉化",
-   "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/io.github.mattisklein.seconds.bar-0.3.0.js"
-  },
-  {
-   "id": "com.ajie.nojump",
-   "name": "桌面书签零跳转 · NoJump",
-   "description": "Cyanide无点击hook,做不到,占位无效果,请用jinsb版",
-   "version": "1.1.0",
-   "author": "Muse 为阿杰制作",
-   "symbol": "puzzlepiece.extension",
-   "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nojump-1.1.0.js"
-  }
- ]
+  "repoName": "阿杰的源（Cyanide版）",
+  "author": "linfu7427-hue",
+  "tweaks": [
+    {
+      "id": "com.ajie.global120hz",
+      "name": "Global120Hz",
+      "description": "Cyanide已内置Force120全局,本插件仅检测记录;无hook改不了帧率请求",
+      "version": "1.1",
+      "author": "Muse",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.global120hz-1.1.js"
+    },
+    {
+      "id": "com.ajie.nopaste",
+      "name": "去粘贴横幅 NoPaste",
+      "description": "Cyanide轮询近似版未真机验证;横幅在druid进程大概率拦不到",
+      "version": "1.2.0",
+      "author": "Muse 为阿杰制作",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nopaste-1.2.0.js"
+    },
+    {
+      "id": "com.ajie.islandexit",
+      "name": "退出收进灵动岛 · IslandExit",
+      "description": "Cyanide无hook API,做不到,占位无效果,请用jinsb版",
+      "version": "1.1.0",
+      "author": "Muse 为阿杰制作",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit-1.1.0.js"
+    },
+    {
+      "id": "local.duobar.capsule.dualsim",
+      "name": "双卡胶囊·原色版 · DuoBar",
+      "description": "Cyanide无结构体/hook,做不到,占位无效果,请用jinsb版",
+      "version": "1.3.0",
+      "author": "Lober26 · 007over汉化 · 原色改",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/local.duobar.capsule.dualsim-1.3.0.js"
+    },
+    {
+      "id": "io.github.mattisklein.seconds.bar",
+      "name": "状态栏秒数 · Seconds 常显版",
+      "description": "Cyanide轮询近似版未真机验证",
+      "version": "0.3.0",
+      "author": "mattisklein · 007over汉化",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/io.github.mattisklein.seconds.bar-0.3.0.js"
+    },
+    {
+      "id": "com.ajie.nojump",
+      "name": "桌面书签零跳转 · NoJump",
+      "description": "Cyanide无点击hook,做不到,占位无效果,请用jinsb版",
+      "version": "1.1.0",
+      "author": "Muse 为阿杰制作",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.nojump-1.1.0.js"
+    },
+    {
+      "id": "com.ajie.islandexit2",
+      "name": "退出收进灵动岛 v2 · IslandExit",
+      "description": "原生灵动岛转场 hook 版：强制 SpringBoard 判定每个 App 都是灵动岛转场目标，退出/打开走系统自带 aperture 网格形变收进岛（不改 frame，避免拉伸）。未真机验证，看日志 IslandExit: apertureTarget / apertureModifier。",
+      "version": "2.0.0",
+      "author": "Muse",
+      "symbol": "puzzlepiece.extension",
+      "scriptURL": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/cyanide/com.ajie.islandexit2-2.0.0.js"
+    }
+  ]
 }
