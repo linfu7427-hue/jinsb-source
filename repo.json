@@ -660,12 +660,12 @@
   {
    "id": "com.ajie.shotisland",
    "name": "截图归岛 · ScreenshotIsland",
-   "version": "1.0.8",
+   "version": "1.0.9",
    "author": "Muse 为阿杰制作（GLM+千问参谋）",
    "description": "截图收进岛+隐藏左下角预览（SSScreenCapturer开关，xrkit同款）。",
    "section": "外观动画",
-   "file": "packages/com.ajie.shotisland-1.0.8.json",
-   "sha256": "d4351c6d2170841fc6c7efa4c31720258b146c7833aa9c6b588cf1f8c2bfdde1"
+   "file": "packages/com.ajie.shotisland-1.0.9.json",
+   "sha256": "eda43acef12b419d22349289cfc60c9deba0497ac1105f3a70a5c82c28915650"
   }
  ]
 }
